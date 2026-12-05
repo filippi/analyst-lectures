@@ -1,6 +1,6 @@
 # Bibliographie annotée
 
-Les 67 notices sont regroupées par sujet. Chaque annotation précise le type de travail et sa contribution au cours. Le lien conduit à la publication ou à sa notice institutionnelle. Les noms de tous les auteurs figurent dans le [fichier BibTeX](../references.bib). [Catalogue](phenomenes.md) · [Revue scientifique](revue.md)
+Les 70 notices sont regroupées par sujet. Chaque annotation précise le type de travail et sa contribution au cours. Le lien conduit à la publication ou à sa notice institutionnelle. Les noms de tous les auteurs figurent dans le [fichier BibTeX](../references.bib). [Catalogue](phenomenes.md) · [Revue scientifique](revue.md)
 
 ## Synthèses et classifications
 
@@ -95,6 +95,10 @@ Cas et climatologie · Californie côtière. Explique des chutes nocturnes d’h
 **R56 · Luo et al. (2024).** Drought triggers and sustains overnight fires in North America  
 *Nature, 627 (8003), 321–327.*  
 Étude statistique · Amérique du Nord. Relie la persistance nocturne des feux à la sécheresse accumulée dans un ensemble de 23 557 incendies. [Publication](https://doi.org/10.1038/s41586-024-07028-5)
+
+<a id="r70"></a>
+
+**R70 · Maranghides et al. (2021).** A Case Study of the Camp Fire – Fire Progression Timeline. *NIST Technical Note 2135*. L’annexe A documente les surfaces journalières. Le chapitre météorologique situe le retour des pluies. [Rapport](https://doi.org/10.6028/NIST.TN.2135)
 
 <a id="r36"></a>
 
@@ -265,6 +269,14 @@ Campagne internationale · profils dans les colonnes. Compare les profils ambian
 **R25 · Wakimoto (1985).** Forecasting Dry Microburst Activity over the High Plains  
 *Monthly Weather Review, 113 (7), 1131–1143.*  
 Étude météorologique · Grandes Plaines. Décrit les profils propices aux microbursts secs et le rôle de l’évaporation sous le nuage. [Publication](https://doi.org/10.1175/1520-0493%281985%29113%3C1131%3Afdmaot%3E2.0.co%3B2)
+
+<a id="r68"></a>
+
+**R68 · Kaplan et al. (2023).** Convective Density Current Circulations That Modulated Meso-γ Surface Winds near the Yarnell Hill Fire. *Fire, 6*, 130. Reconstruction et simulation des microbursts secs et de l’écoulement dans les canyons. [Publication](https://doi.org/10.3390/fire6040130)
+
+<a id="r69"></a>
+
+**R69 · McGowan, Guyot, Seifried et Soderholm (2025).** Observations of a frontal–trough merger over a wildfire, Queensland, Australia. *Quarterly Journal of the Royal Meteorological Society, 151*, e5012. Coupes radar et mesures de surface pendant le passage d’orages près du feu de Tara. [Publication](https://doi.org/10.1002/qj.5012)
 
 <a id="r48"></a>
 

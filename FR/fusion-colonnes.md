@@ -34,4 +34,4 @@ Si plusieurs foyers alimentent durablement la même ascendance, la colonne peut 
 
 Repérer la hauteur à laquelle les bords des colonnes se touchent. Elle s’abaisse lorsque les sources se rapprochent. Le dessin conserve deux bases distinctes pendant toute la séquence. [Figure fixe](../assets/figures/fusion-colonnes.png) · [Vidéo MP4](../assets/figures/fusion-colonnes.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/convection_feu.py)
 
-[Précédent · Pyroconvection humide profonde et pyroCb](pyrocb.md) · [Catalogue des phénomènes](phenomenes.md)
+[Précédent · Pyroconvection humide profonde et pyroCb](pyrocb.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Rafale descendante sèche](virga.md)

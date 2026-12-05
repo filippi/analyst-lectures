@@ -1,0 +1,69 @@
+{
+  "sources": {
+    "extension_ha": "NIST TN 2135, annexe A, tableau 37, https://doi.org/10.6028/NIST.TN.2135",
+    "oroville": "PRCP, mm par jour de relevé, https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00093210.dly",
+    "paradise": "PRCP, mm par jour de relevé, https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USC00046685.dly"
+  },
+  "observations": [
+    {
+      "jour": 16,
+      "extension_ha": 1287,
+      "oroville": 0.0,
+      "paradise": null
+    },
+    {
+      "jour": 17,
+      "extension_ha": 946,
+      "oroville": 0.0,
+      "paradise": null
+    },
+    {
+      "jour": 18,
+      "extension_ha": 323,
+      "oroville": 0.0,
+      "paradise": null
+    },
+    {
+      "jour": 19,
+      "extension_ha": 19,
+      "oroville": 0.0,
+      "paradise": null
+    },
+    {
+      "jour": 20,
+      "extension_ha": 731,
+      "oroville": 0.0,
+      "paradise": null
+    },
+    {
+      "jour": 21,
+      "extension_ha": null,
+      "oroville": 23.9,
+      "paradise": null
+    },
+    {
+      "jour": 22,
+      "extension_ha": null,
+      "oroville": 4.1,
+      "paradise": null
+    },
+    {
+      "jour": 23,
+      "extension_ha": null,
+      "oroville": 10.4,
+      "paradise": null
+    },
+    {
+      "jour": 24,
+      "extension_ha": null,
+      "oroville": 1.3,
+      "paradise": null
+    },
+    {
+      "jour": 25,
+      "extension_ha": null,
+      "oroville": 0.0,
+      "paradise": null
+    }
+  ]
+}
