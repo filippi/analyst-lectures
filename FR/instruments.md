@@ -12,6 +12,8 @@ Pour étudier un incendie, ouvrir sa fiche dans **Tabula Caloris**. Associer le 
 
 **Exemple vérifiable · Saumos, Gironde, juillet 2026.** La référence historique `87184dc05ffffff_8201a9964400` est signalée comme fusionnée par l’archive. La clé de destination est `87184ddb0ffffff_8201a9828000`, affichée sous la forme courte **AYTdsIBqYKA**. Cette fiche permet de reprendre le même événement d’une séance à la suivante. Pour le 24 juillet, le chapitre sur le pyroCu fournit le sondage et l’imagerie à examiner à côté des points chauds. [Fiche événement](https://forefire.univ-corse.fr/tabula-caloris/event.html?AYTdsIBqYKA) · [Correspondance des clés dans l’archive publique](https://forefire.univ-corse.fr/tabula-caloris/stfyhotspot.php?api=resolve&key=87184dc05ffffff_8201a9964400&db=ARCH) · [Rejeu du 24 juillet](panache-pyrocu.md)
 
+Dans THERRA, ouvrir Saumos avec la clé [AYTdsIBqYKA](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=AYTdsIBqYKA). Les deux identifiants, les dates et les secteurs des autres cas figurent dans le [répertoire des feux](feux-therra.md).
+
 <a id="satellites"></a>
 
 ## Satellite · du rayonnement au feu suivi
@@ -54,6 +56,8 @@ Pour examiner une **convergence ou une rotation**, lire la différence de vitess
 | Réseau de foudre au sol ou imageur spatial LI | Signaux électromagnétiques aux stations du réseau, ou impulsions lumineuses détectées depuis l’espace. | Localisations et chronologie de l’activité électrique selon la définition du produit. Comparer à l’écho et au sommet nuageux en tenant compte de la couverture et de la parallaxe satellitaire. L’attribution d’un nouvel allumage exige un constat au sol. |
 
 [Observation des nuages *flammagenitus*, OMM](https://cloudatlas.wmo.int/en/flammagenitus.html) · [Radiosondages, NWS](https://www.weather.gov/upperair/factsheet) · [Instruments MTG, EUMETSAT](https://www.eumetsat.int/meteosat-third-generation) · [Cas de courant de densité à Pedrógão Grande](bibliographie.md#r26)
+
+**THERRA** · [Pedrógão Grande · A5BFmoBZRTI](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=A5BFmoBZRTI).
 
 <a id="modèles-et-simulations"></a>
 

@@ -6,6 +6,8 @@ Un flanc peut devenir une tête après une bascule de vent. Des foyers peuvent a
 
 [Lire la revue scientifique](revue.md) · [Consulter la bibliographie annotée](bibliographie.md) · [Importer les références BibTeX](../references.bib)
 
+[Retrouver les feux du catalogue dans THERRA · noms, dates et clés des clusters](feux-therra.md)
+
 ### Vent, masses d’air et couche limite
 
 | Picto | Phénomène | Terme anglais | Ce qui peut changer sur le feu | Sources |

@@ -29,3 +29,6 @@ Rejouer les séquences avec les heures d’acquisition. Consigner ce qui était 
 | Conséquence | Comparer les contours avant et après, en vérifiant si l’ancien flanc est devenu tête et sur quelle longueur. |
 
 Le feu de Kilmore East fournit une reconstruction de ce mécanisme. Les publications distinguent la chronologie de la bascule et la réponse du périmètre. [Météorologie de Black Saturday](bibliographie.md#r03) · [Reconstruction de Kilmore East](bibliographie.md#r04)
+
+
+**THERRA** · [Kilmore East, passage de 04 h 50 UTC · C-RIaIBJjRM](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=C-RIaIBJjRM) · [passage de 15 h 51 UTC · C-RIY4BJja4](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=C-RIY4BJja4).

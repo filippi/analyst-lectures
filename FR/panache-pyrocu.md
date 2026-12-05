@@ -10,6 +10,8 @@ Au-dessus d’un feu, la fumée rend l’ascendance visible bien avant qu’un n
 
 Sur un radiosondage, repérer d’abord les couches sèches, humides et stables ainsi que le vent avec l’altitude. Le LCL est le niveau de condensation calculé pour une parcelle donnée soulevée depuis son niveau initial. Sur les feux Bald et Rocky, le niveau de condensation convective (CCL) estimait mieux la base nuageuse observée que le LCL de surface. Les deux restent des repères environnementaux. Le mélange qui monte au-dessus du feu a sa propre température et sa propre humidité. [Lareau et Clements, 2016](bibliographie.md#r20)
 
+**THERRA** · [El Portal, panache sec · Apq2Y4BT1J8](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=Apq2Y4BT1J8) · [Bald, 2014 · AoEBTYBT2eA](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=AoEBTYBT2eA) · [Rocky, 2015 · AoM4CIBVucc](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=AoM4CIBVucc).
+
 ## Animation · Suivre la même ascendance
 
 <video controls playsinline preload="none" poster="../assets/figures/panache_pyrocu.png" src="../assets/figures/panache_pyrocu.mp4" aria-label="Coupe animée du panache sec et des premières gouttelettes au niveau où la température rejoint le point de rosée"></video>
@@ -31,6 +33,8 @@ Ce schéma idéalise une parcelle. Au départ, *T* vaut 34 °C et *Td* 14 °C. L
 [Chapitre sur les instruments](instruments.md) · [Observations d’une colonne et de ses descendances](bibliographie.md#r51)
 
 ## Après · Rejouer Saumos le 24 juillet 2026
+
+Ouvrir le cluster de Saumos [AYTdsIBqYKA](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=AYTdsIBqYKA) et sélectionner le 24 juillet. Les points chauds situent le foyer à comparer au sondage de Mérignac et aux images de la colonne.
 
 **1. Possible, d’après l’atmosphère ambiante.** Le ballon de Bordeaux-Mérignac est lâché à **11 h 15 UTC, soit 13 h 15 locales**. Entre 1 000 et 1 250 m d’altitude, l’écart médian *T − Td* atteint **40,4 °C** sur 22 niveaux. Il se réduit à **11,6 °C** entre 2 750 et 3 000 m sur 24 niveaux. Une colonne qui incorpore l’air de la première couche peut se diluer fortement. L’air de la seconde couche est plus proche de la saturation. Restent ouvertes la puissance de l’ascendance, la quantité d’air entraîné et la hauteur effectivement atteinte. C’est une lecture rétrospective du profil disponible ce jour-là. [Montée originale, Météo-France, station OMM 07510, cycle nominal de 12 UTC](https://meteofrance.s3.sbg.io.cloud.ovh.net/data/OBS/RS/2026/07/24/07510.2026072412.json)
 

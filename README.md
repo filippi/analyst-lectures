@@ -10,6 +10,8 @@ Le [guide international des formations et ressources](documentation/index.md) et
 
 Les pages du cours sont les fichiers Markdown de `FR/`, `EN/`, `ES/` et `PT/`. Donner à chaque page un seul titre de niveau 1. Les liens relatifs entre fichiers `.md`, vers les figures et vers les références fonctionnent dans le dépôt. Le générateur adapte les liens pour le site.
 
+Pour chaque feu étudié dans une nouvelle fiche, rapprocher les détections THERRA du lieu et de la date de la publication. Afficher la clé courte cliquable près du cas. Consigner la clé native, la version de l’archive et la portée du rapprochement dans le [répertoire des feux](FR/feux-therra.md). Si plusieurs clés correspondent, préciser le secteur ou le passage associé à chacune. Si aucune ne convient, indiquer la fenêtre et la zone recherchées.
+
 Avec Python 3.10 ou ultérieur et Pandoc installé, depuis la racine du dépôt :
 
 ```sh

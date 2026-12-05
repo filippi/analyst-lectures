@@ -41,6 +41,10 @@ Sur un feu déjà actif, le vent peut accélérer la tête dans l’axe où elle
 
 **Entre 22 h et 00 h UTC, plus au nord**, les auteurs documentent un autre signal. Un front froid traverse des feux actifs dans le Texas Panhandle et le sud-ouest de l’Oklahoma. Près de Shamrock, la propagation change de direction avec le passage au vent de nord et menace dix bâtiments. L’heure de cette bascule sur les feux vient du récit de terrain ; la station de Lubbock documente les conditions régionales quelques heures auparavant. [Lindley et al. (2006), section 4](https://nwafiles.nwas.org/file/nwafiles/ej/pdf/2006-EJ7.pdf)
 
+À Shamrock, un pixel du cluster [AmwnDIBDuto](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=AmwnDIBDuto) se trouve dans le contour brûlé le **3 janvier à 20 h 09 UTC**, deux jours après la bascule. Le rattachement reste possible. Plus à l’ouest, le feu de Howardwick possède sa propre clé, [Am0aCoBDuDo](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=Am0aCoBDuDo), avec des détections dès le 1ᵉʳ janvier. [Contrôle sur les périmètres MTBS](feux-therra.md)
+
 **Un point de comparaison européen.** À Faro, le 13 juillet 2022, Couto et al. relient la propagation rapide depuis Gambelas à un fort flux d’est à sud-est issu du détroit de Gibraltar. Leur analyse associe circulation de grande échelle, vent régional simulé, mesures d’une station côtière et emprise brûlée. Ce cas permet de travailler l’advection et le vent de basses couches. Pour diagnostiquer en plus une ligne sèche, il faudrait établir le contraste d’humidité de part et d’autre d’une limite au sol. [Couto et al. (2025), figures 1 et 6 à 9 et annexe A](https://www.mdpi.com/2571-6255/8/9/362)
+
+**THERRA** · [Gambelas, feu de Faro · A5EVgIBizfg](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=A5EVgIBizfg).
 
 [Retour au catalogue des phénomènes](phenomenes.md)
