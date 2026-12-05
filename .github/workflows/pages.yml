@@ -33,6 +33,7 @@ jobs:
           python animations/render.py
           python animations/profil_saumos.py
           python animations/secteur_sec.py
+          python animations/blocage.py
       - name: Construire le site et vérifier ses liens
         run: python scripts/build.py
       - uses: actions/upload-pages-artifact@v3
