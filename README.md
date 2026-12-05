@@ -41,6 +41,8 @@ python animations/render.py
 python animations/profil_saumos.py
 python animations/secteur_sec.py
 python animations/blocage.py
+python animations/kilmore.py
+python animations/couche_limite.py
 python scripts/build.py
 ```
 
