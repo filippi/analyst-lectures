@@ -28,6 +28,6 @@ Replacer les couches stables et le vent par rapport à la crête. Les rafales no
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 69 niveaux de température, jusqu’à 11 hPa. Dernier point de rosée exploité à 11 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2009-05-08+00%3A00%3A00&id=72293&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72293-200905080000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72293-200905080000.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2009-05-08+00%3A00%3A00&id=72293&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72293-200905080000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72293-200905080000.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Vent descendant, foehn et onde de montagne](foehn.md)

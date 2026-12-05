@@ -28,6 +28,6 @@ Rechercher les couches où la température rejoint le point de rosée et la pré
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 149 niveaux de température, jusqu’à 8 hPa. Dernier point de rosée exploité à 8 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2015-07-30+12%3A00%3A00&id=72493&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72493-201507301200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72493-201507301200.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2015-07-30+12%3A00%3A00&id=72493&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72493-201507301200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72493-201507301200.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Condensation et pyrocumulus](pyrocumulus.md) · [Du panache sec au pyrocumulus](panache-pyrocu.md)

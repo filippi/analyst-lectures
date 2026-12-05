@@ -49,4 +49,4 @@ Sur un feu déjà actif, le vent peut accélérer la tête dans l’axe où elle
 
 [Retour au catalogue des phénomènes](phenomenes.md)
 
-**Radiosondages du rejeu.** [Gambelas (Faro)](sondage-gambelas.md) · [Shamrock](sondage-shamrock.md) · [Howardwick](sondage-howardwick.md) · [Lubbock (station de référence)](sondage-lubbock.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#axes) · [Gambelas (Faro)](sondage-gambelas.md) · [Shamrock](sondage-shamrock.md) · [Howardwick](sondage-howardwick.md) · [Lubbock (station de référence)](sondage-lubbock.md).

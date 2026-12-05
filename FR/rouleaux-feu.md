@@ -32,6 +32,6 @@ Haines décrit des images animées où apparaissent **deux vortex horizontaux ap
 
 Suivre une particule sur chaque rouleau. Sur le côté qui fait face à l’autre rouleau, les deux particules ont une composante ascendante. [Figure fixe](../assets/figures/rouleaux-feu.png) · [Vidéo MP4](../assets/figures/rouleaux-feu.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/rotation.py)
 
-**Radiosondages du rejeu.** [Mack Lake](sondage-mack.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#axes) · [Mack Lake](sondage-mack.md).
 
 [Précédent · Tourbillon de feu et vortex de grande intensité](vortex-feu.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Soulèvement et transport de brandons](brandons.md)

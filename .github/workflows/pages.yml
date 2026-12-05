@@ -31,6 +31,7 @@ jobs:
       - name: Produire les animations et les figures
         run: |
           python animations/render.py
+          python animations/render_emagramme.py
           python animations/profil_saumos.py
           python animations/secteur_sec.py
           python animations/blocage.py

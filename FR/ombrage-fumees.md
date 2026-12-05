@@ -34,6 +34,6 @@ Les clés principales sont [River · AoAgiIBVuww](https://pyroscope.ecmwf-pyrosc
 
 Comparer le flux solaire descendant et la profondeur du mélange. Les flèches et les hauteurs sont schématiques. La comparaison quantitative se trouve dans l’étude des simulations jumelles. [Figure fixe](../assets/figures/ombrage-fumees.png) · [Vidéo MP4](../assets/figures/ombrage-fumees.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/rotation.py)
 
-**Radiosondages du rejeu.** [River Complex](sondage-river.md) · [South Complex](sondage-south.md) · [Route Complex](sondage-route.md) · [Fork Complex](sondage-fork.md) · [Mad River Complex](sondage-mad-river.md) · [Gasquet Complex](sondage-gasquet.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#couches) · [River Complex](sondage-river.md) · [South Complex](sondage-south.md) · [Route Complex](sondage-route.md) · [Fork Complex](sondage-fork.md) · [Mad River Complex](sondage-mad-river.md) · [Gasquet Complex](sondage-gasquet.md).
 
 [Précédent · Jonction de fronts](jonction-fronts.md) · [Catalogue des phénomènes](phenomenes.md)

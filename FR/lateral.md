@@ -32,6 +32,6 @@ Depuis Santiago Peak, la caméra HPWREN orientée vers l’ouest fournit une ima
 
 Repérer le premier instant où l’on mesurerait une avancée différente selon que l’on suit la lisière continue ou le foyer isolé le plus éloigné. La vidéo de terrain est disponible dans les compléments de l’article. [Figure fixe](../assets/figures/lateral.png) · [Vidéo MP4](../assets/figures/lateral.mp4) · [Animation Python](https://github.com/filippi/analyst-lectures/blob/main/animations/relief.py)
 
-**Radiosondages du rejeu.** [Airport Fire](sondage-airport.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#axes) · [Airport Fire](sondage-airport.md).
 
 [Précédent · Ressaut hydraulique, décollement et rotor sous le vent](ressaut.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Embrasement accéléré en ravin](ravin.md)

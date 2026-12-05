@@ -38,6 +38,7 @@ python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r animations/requirements.txt
 python animations/render.py
+python animations/render_emagramme.py
 python animations/profil_saumos.py
 python animations/secteur_sec.py
 python animations/blocage.py
@@ -52,6 +53,16 @@ python scripts/build.py
 ```
 
 Le rendu produit une vidéo H.264 et extrait l’image fixe de sa dernière séquence. Les fichiers fournis permettent aussi de travailler sur le texte avec Python et Pandoc seuls.
+
+## Leçon longue sur l’émagramme
+
+La [leçon française](FR/lire-emagramme.md) reprend le scénario de Jean-Baptiste Filippi et Antonella Massaiu. Dans `animations/emagramme/fr.json`, chaque séquence comporte son texte à l’écran, ses notes pour le formateur et sa durée. Les deux exercices d’observation utilisent les fichiers archivés dans `assets/sondages` et `assets/saumos`. Le profil d’exercice peut être recréé avec `python animations/emagramme/generate_synthetic.py`. Le script de rendu produit le MP4 silencieux, son image de présentation, les chapitres, le commentaire WebVTT et le texte du formateur. Le rendu synchronise aussi les minutages de la page française grâce aux identifiants de séquence.
+
+### Consigne pour une leçon sur les modèles et les ensembles
+
+> Choisir un épisode publié avec un cycle déterministe, les membres d’un ensemble et des observations indépendantes. Poser une question de briefing à une échéance précise. Sur une carte à grande échelle, suivre le déplacement du système. À validité et variable identiques, comparer le déterministe, la dispersion des membres et le franchissement d’un seuil défini. Masquer les observations pendant l’exercice, puis les révéler et expliquer ce qui aurait conduit à réviser le scénario au voisinage du feu. Donner producteur, cycle UTC, validité, climatologie du seuil et limites de représentativité.
+
+Première application dans le cours : [la chaleur du 19 juillet 2022 sur l’ouest de l’Europe](FR/prevision.md#chaleur-ensemble).
 
 ## Reproduire les radiosondages du cours français
 

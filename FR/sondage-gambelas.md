@@ -28,6 +28,6 @@ Situer le sondage par rapport au secteur sec et à la bascule. Les stations succ
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 381 niveaux de température, jusqu’à 100 hPa. Dernier point de rosée exploité à 100 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2022-07-13+12%3A00%3A00&id=08536&type=TEXT%3ALIST) · [Niveaux du profil en CSV](../assets/sondages/profils/08536-202207131200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/08536-202207131200.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2022-07-13+12%3A00%3A00&id=08536&type=TEXT%3ALIST) · [Niveaux du profil en CSV](../assets/sondages/profils/08536-202207131200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/08536-202207131200.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Passage dépressionnaire, secteur sec, ligne sèche](passage-depressionnaire.md)

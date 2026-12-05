@@ -28,6 +28,6 @@ Examiner la profondeur de la couche sèche sous le niveau humide. La DCAPE suppo
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 60 niveaux de température, jusqu’à 95 hPa. Dernier point de rosée exploité à 95 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2013-06-30+12%3A00%3A00&id=74626&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/74626-201306301200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/74626-201306301200.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2013-06-30+12%3A00%3A00&id=74626&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/74626-201306301200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/74626-201306301200.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Rafale descendante sèche, souvent sous virga](virga.md)

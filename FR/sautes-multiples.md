@@ -32,6 +32,6 @@ Cruz et ses collègues confrontent les observations aériennes, les récits horo
 
 Mettre en pause au premier foyer détaché, puis à son premier contact avec un voisin. Le contour englobant les foyers efface cette phase intermédiaire. [Figure fixe](../assets/figures/sautes-multiples.png) · [Vidéo MP4](../assets/figures/sautes-multiples.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/rotation.py)
 
-**Radiosondages du rejeu.** [Kilmore East](sondage-kilmore.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#panache) · [Kilmore East](sondage-kilmore.md).
 
 [Précédent · Soulèvement et transport de brandons](brandons.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Jonction de fronts](jonction-fronts.md)

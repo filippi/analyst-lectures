@@ -34,6 +34,6 @@ Sous le noyau, la pluie peut atténuer la combustion des éléments fins exposé
 
 Après l’arrivée de la descendance au sol, suivre les deux flèches qui s’écartent du noyau. Une lisière située au-delà du rideau peut recevoir une rafale en gardant un faible cumul de pluie. [Figure fixe](../assets/figures/microburst-humide.png) · [Vidéo MP4](../assets/figures/microburst-humide.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/orages.py)
 
-**Radiosondages du rejeu.** [Tara](sondage-tara.md) · [Osaka (référence météorologique)](sondage-osaka.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#descente) · [Tara](sondage-tara.md) · [Osaka (référence météorologique)](sondage-osaka.md).
 
 [Précédent · Rafale descendante sèche, souvent sous virga](virga.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Courant de densité, front de rafales et système orageux extérieur](front-rafales.md)

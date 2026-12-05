@@ -26,6 +26,6 @@ Comparer les couches sèches et humides à la hauteur du panache. Le LCL de l’
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 640 niveaux de température, jusqu’à 14 hPa. Dernier point de rosée exploité à 14 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · Météo-France](https://meteofrance.s3.sbg.io.cloud.ovh.net/data/OBS/RS/2026/07/26/07510.2026072612.json) · [Niveaux du profil en CSV](../assets/sondages/profils/07510-202607261115.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/07510-202607261115.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · Météo-France](https://meteofrance.s3.sbg.io.cloud.ovh.net/data/OBS/RS/2026/07/26/07510.2026072612.json) · [Niveaux du profil en CSV](../assets/sondages/profils/07510-202607261115.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/07510-202607261115.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Du panache sec au pyrocumulus](panache-pyrocu.md)

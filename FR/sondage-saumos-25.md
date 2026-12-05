@@ -38,6 +38,6 @@ Les trames publiques de la sonde M20 **310-2-01868** permettent de prolonger la 
 
 Ce test montre la part du diagnostic qui dépend de l’humidité supposée. Les trois lignes décrivent la même ascension. [Trames SondeHub](https://history.sondehub.org/serial/310-2-01868.json.gz) · [Données de la partie haute et nombre de trames](../assets/sondages/saumos-telemetrie.csv) · [Réduction des trames](https://github.com/filippi/analyst-lectures/blob/main/scripts/telemetrie_saumos.py)
 
-[Bulletin source · Météo-France](https://meteofrance.s3.sbg.io.cloud.ovh.net/data/OBS/RS/2026/07/25/07510.2026072512.json) · [Niveaux du profil en CSV](../assets/sondages/profils/07510-202607251115.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/07510-202607251115.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · Météo-France](https://meteofrance.s3.sbg.io.cloud.ovh.net/data/OBS/RS/2026/07/25/07510.2026072512.json) · [Niveaux du profil en CSV](../assets/sondages/profils/07510-202607251115.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/07510-202607251115.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Du panache sec au pyrocumulus](panache-pyrocu.md)

@@ -28,6 +28,6 @@ Chercher une couche stable au-dessus du relief et un vent transversal. Pour plac
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 155 niveaux de température, jusqu’à 5 hPa. Dernier point de rosée exploité à 5 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2023-08-09+00%3A00%3A00&id=91285&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/91285-202308090000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/91285-202308090000.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2023-08-09+00%3A00%3A00&id=91285&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/91285-202308090000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/91285-202308090000.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Ressaut hydraulique, décollement et rotor sous le vent](ressaut.md)

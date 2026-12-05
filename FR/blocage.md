@@ -55,4 +55,4 @@ Le North Fork Fire de 1988 précède l’archive THERRA. Pour le cas russe, on p
 
 [Retour au catalogue des phénomènes](phenomenes.md)
 
-**Radiosondages du rejeu.** [Chatoura](sondage-chatoura.md) · [North Fork (Yellowstone)](sondage-north-fork.md) · [North Fork (retour des précipitations)](sondage-north-fork-pluie.md) · [Chatoura (rupture du blocage)](sondage-chatoura-fin.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#axes) · [Chatoura](sondage-chatoura.md) · [North Fork (Yellowstone)](sondage-north-fork.md) · [North Fork (retour des précipitations)](sondage-north-fork-pluie.md) · [Chatoura (rupture du blocage)](sondage-chatoura-fin.md).

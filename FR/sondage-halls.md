@@ -26,6 +26,6 @@ Comparer le vent des basses couches à l’orientation de la côte ou de la vall
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 73 niveaux de température, jusqu’à 10 hPa. Dernier point de rosée exploité à 10 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2008-10-07+12%3A00%3A00&id=72493&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72493-200810071200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72493-200810071200.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2008-10-07+12%3A00%3A00&id=72493&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72493-200810071200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72493-200810071200.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Front de brise, rencontre de brises et brise de vallée](brises.md)

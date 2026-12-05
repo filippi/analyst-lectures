@@ -32,6 +32,6 @@ Dans la **figure 6**, Lareau et Clements suivent le bord supérieur d’une mêm
 
 Choisir une bouffée grise dès son apparition au sol. Elle s’élargit et se déporte pendant la montée. Les flèches bleues indiquent l’incorporation d’air sur le bord du panache. Les vitesses d’El Portal sont celles du rejeu ci-dessus. [Figure fixe](../assets/figures/panache-sec.png) · [Vidéo MP4](../assets/figures/panache-sec.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/convection_feu.py)
 
-**Radiosondages du rejeu.** [El Portal](sondage-el-portal.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#ascension-seche) · [El Portal](sondage-el-portal.md).
 
 [Précédent · Pulsations et turbulence des flammes](pulsations.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Condensation et pyrocumulus](pyrocumulus.md)

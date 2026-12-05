@@ -34,6 +34,6 @@ Le Dixie Fire fournit une seconde configuration observée, avec des vortex de se
 
 Suivre l’intensification du signal de part et d’autre de l’axe. Les couleurs représentent la projection du vent sur le faisceau dans un vortex imposé. [Figure fixe](../assets/figures/vortex-feu.png) · [Vidéo MP4](../assets/figures/vortex-feu.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/rotation.py)
 
-**Radiosondages du rejeu.** [Carr Fire](sondage-carr.md) · [Dixie Fire](sondage-dixie.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#axes) · [Carr Fire](sondage-carr.md) · [Dixie Fire](sondage-dixie.md).
 
 [Précédent · Pluie mouillante](pluie-mouillante.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Rouleaux horizontaux liés au feu](rouleaux-feu.md)

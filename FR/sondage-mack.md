@@ -28,6 +28,6 @@ Lire la direction du vent et la stabilité au-dessus du front. Orienter la coupe
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 55 niveaux de température, jusqu’à 20 hPa. Dernier point de rosée exploité à 337 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=1980-05-05+12%3A00%3A00&id=72637&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72637-198005051200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72637-198005051200.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=1980-05-05+12%3A00%3A00&id=72637&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72637-198005051200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72637-198005051200.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Rouleaux horizontaux liés au feu](rouleaux-feu.md)

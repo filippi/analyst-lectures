@@ -26,6 +26,6 @@ Lire les couches où la température augmente avec l’altitude, puis comparer l
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 58 niveaux de température, jusqu’à 14 hPa. Dernier point de rosée exploité à 14 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2003-08-29+00%3A00%3A00&id=72493&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72493-200308290000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72493-200308290000.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2003-08-29+00%3A00%3A00&id=72493&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72493-200308290000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72493-200308290000.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Inversion, rupture de l’inversion et dessèchement nocturne en altitude](inversion.md)

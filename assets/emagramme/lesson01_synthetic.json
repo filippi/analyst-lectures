@@ -1,0 +1,14 @@
+{
+  "id": "L01-SYNTH-001",
+  "source": "Authored synthetic teaching profile; see generate_synthetic.py",
+  "time_utc": "2026-07-28T12:00:00Z",
+  "latitude": 44.73,
+  "longitude": -0.79,
+  "kind": "synthetic",
+  "height_type": "geopotential",
+  "height_reference": "AGL",
+  "reference_elevation_m": 0,
+  "time_and_location": "Illustrative metadata, not a real event",
+  "interpolation": "Piecewise linear in ln(p), 5 hPa sampling",
+  "heights": "Hydrostatic geopotential thickness using environmental virtual temperature"
+}

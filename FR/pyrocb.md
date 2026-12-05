@@ -32,6 +32,6 @@ Les vues aériennes montrent la transition de la fumée vers le nuage. Le radar 
 
 Arrêter la séquence à la formation du premier nuage, puis lorsque la colonne pénètre dans la couche de phase mixte. Dans ce scénario, le sommet s’étale en altitude. La séquence représente une évolution possible depuis le pyroCu. [Figure fixe](../assets/figures/pyrocb.png) · [Vidéo MP4](../assets/figures/pyrocb.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/convection_feu.py)
 
-**Radiosondages du rejeu.** [Pioneer Fire](sondage-pioneer.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#energies) · [Pioneer Fire](sondage-pioneer.md).
 
 [Précédent · Condensation et pyrocumulus](pyrocumulus.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Regroupement de colonnes et combustion simultanée sur une grande profondeur](fusion-colonnes.md)

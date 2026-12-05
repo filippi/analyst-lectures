@@ -28,6 +28,6 @@ Examiner l’altitude de condensation, l’inhibition et le potentiel de descend
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 42 niveaux de température, jusqu’à 20 hPa. Dernier point de rosée exploité à 20 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · NOAA NCEI · IGRA v2](https://www.ncei.noaa.gov/pub/data/igra/data/data-por/POM00008536-data.txt.zip) · [Niveaux du profil en CSV](../assets/sondages/profils/08536-201706171200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/08536-201706171200.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · NOAA NCEI · IGRA v2](https://www.ncei.noaa.gov/pub/data/igra/data/data-por/POM00008536-data.txt.zip) · [Niveaux du profil en CSV](../assets/sondages/profils/08536-201706171200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/08536-201706171200.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Courant de densité, front de rafales et système orageux extérieur](front-rafales.md) · [Jonction de fronts](jonction-fronts.md)

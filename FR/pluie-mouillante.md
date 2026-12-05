@@ -34,6 +34,6 @@ Le pluviomètre NOAA d’**Oroville Municipal Airport**, à environ 29 km au sud
 
 Lire les deux graphiques à la même date. Les croix signalent la fin de la série des périmètres disponibles dans le tableau du NIST. Les relevés du pluviomètre se poursuivent. Une croix ne constitue donc pas une mesure de croissance nulle. [Figure fixe](../assets/figures/pluie-mouillante.png) · [Vidéo MP4](../assets/figures/pluie-mouillante.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/orages.py)
 
-**Radiosondages du rejeu.** [Camp Fire (retour de la pluie)](sondage-camp-pluie.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#axes) · [Camp Fire (retour de la pluie)](sondage-camp-pluie.md).
 
 [Précédent · Foudre d’orage et foudre produite par le feu](foudre.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Tourbillon de feu](vortex-feu.md)

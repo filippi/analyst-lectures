@@ -34,6 +34,6 @@ Une brise traversante peut exposer un nouveau flanc. Une convergence qui reste p
 
 Mettre en pause avant le passage à la station. Le vent y souffle encore vers la mer. Reprendre la lecture et repérer le moment où la limite franchit la station, puis le sens du courant qui la dépasse. [Figure fixe](../assets/figures/brises.png) · [Vidéo MP4](../assets/figures/brises.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/couche_limite.py)
 
-**Radiosondages du rejeu.** [D’Estrées Bay](sondage-destrees.md) · [Hall’s Valley](sondage-halls.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#couches) · [D’Estrées Bay](sondage-destrees.md) · [Hall’s Valley](sondage-halls.md).
 
 [Précédent · Inversions et dessèchement nocturne](inversion.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Canalisation, vent de col ou de vallée](col.md)

@@ -28,6 +28,6 @@ Le profil décrit l’environnement au-dessus du feu. La durée des pulsations e
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 73 niveaux de température, jusqu’à 10 hPa. Dernier point de rosée exploité à 10 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2007-08-16+12%3A00%3A00&id=72776&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72776-200708161200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72776-200708161200.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2007-08-16+12%3A00%3A00&id=72776&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72776-200708161200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72776-200708161200.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Pulsations et turbulence des flammes](pulsations.md)

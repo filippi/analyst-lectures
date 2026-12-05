@@ -28,6 +28,6 @@ Comparer la direction du vent en altitude à la crête et aux isochrones. La pro
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 155 niveaux de température, jusqu’à 7 hPa. Dernier point de rosée exploité à 7 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2024-09-10+12%3A00%3A00&id=72293&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72293-202409101200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72293-202409101200.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2024-09-10+12%3A00%3A00&id=72293&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72293-202409101200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72293-202409101200.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Propagation latérale sous le vent d’une crête](lateral.md)

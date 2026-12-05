@@ -28,6 +28,6 @@ Comparer le potentiel de refroidissement en descente à l’existence de précip
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 140 niveaux de température, jusqu’à 9 hPa. Dernier point de rosée exploité à 9 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2016-01-06+00%3A00%3A00&id=94610&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/94610-201601060000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/94610-201601060000.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2016-01-06+00%3A00%3A00&id=94610&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/94610-201601060000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/94610-201601060000.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Descendances et écoulement sortant d’une cellule issue du feu](sortie-pyroconvective.md)

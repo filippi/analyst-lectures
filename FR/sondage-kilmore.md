@@ -26,6 +26,6 @@ La direction du vent dans les premiers kilomètres décrit le régime avant le f
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 80 niveaux de température, jusqu’à 18 hPa. Dernier point de rosée exploité à 18 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2009-02-07+00%3A00%3A00&id=94866&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/94866-200902070000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/94866-200902070000.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2009-02-07+00%3A00%3A00&id=94866&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/94866-200902070000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/94866-200902070000.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Front froid, bascule rapide](front-froid.md) · [Convection sèche de couche limite, thermiques et rouleaux](thermiques.md) · [Pluie de brandons, sautes multiples et coalescence](sautes-multiples.md)

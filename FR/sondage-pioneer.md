@@ -26,6 +26,6 @@ Confronter les énergies des trois parcelles à la profondeur nuageuse observée
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 134 niveaux de température, jusqu’à 5 hPa. Dernier point de rosée exploité à 5 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2016-08-29+12%3A00%3A00&id=72681&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72681-201608291200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72681-201608291200.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2016-08-29+12%3A00%3A00&id=72681&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72681-201608291200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72681-201608291200.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Pyroconvection humide profonde et pyroCb](pyrocb.md)

@@ -32,6 +32,6 @@ L’exposition augmente dans le secteur encore ouvert du V. Un déplacement rapi
 
 Les tirets conservent la position initiale. Dans cet exemple purement géométrique, chaque branche garde sa vitesse normale alors que leur intersection parcourt la bissectrice. [Figure fixe](../assets/figures/jonction-fronts.png) · [Vidéo MP4](../assets/figures/jonction-fronts.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/rotation.py)
 
-**Radiosondages du rejeu.** [Escalos Fundeiros et Regadas](sondage-pedrogao.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#axes) · [Escalos Fundeiros et Regadas](sondage-pedrogao.md).
 
 [Précédent · Pluie de brandons, sautes multiples et coalescence](sautes-multiples.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Ombrage par les fumées et rétroaction sur le mélange](ombrage-fumees.md)

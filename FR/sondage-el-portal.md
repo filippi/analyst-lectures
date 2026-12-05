@@ -28,6 +28,6 @@ Comparer le vent ambiant à celui mesuré au voisinage des différents flancs. L
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 122 niveaux de température, jusqu’à 7 hPa. Dernier point de rosée exploité à 7 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2014-07-28+12%3A00%3A00&id=72489&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72489-201407281200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72489-201407281200.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2014-07-28+12%3A00%3A00&id=72489&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72489-201407281200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72489-201407281200.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Appel d’air et convergence au front](appel-air.md) · [Panache sec, ascendance et entraînement d’air ambiant](panache-sec.md)

@@ -34,6 +34,6 @@ Le feu est déjà actif lorsque le plus fort de deux épisodes de *Sundowner* po
 
 Choisir une flèche et comparer sa trajectoire à la position de l’onde. L’air se déplace tandis que le motif reste en place. Repérer où une station de mi-pente intercepterait la branche descendante. [Image fixe](../assets/figures/foehn.png) · [Vidéo MP4](../assets/figures/foehn.mp4) · [Animation Python](https://github.com/filippi/analyst-lectures/blob/main/animations/relief.py)
 
-**Radiosondages du rejeu.** [Jesusita](sondage-jesusita.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#couches) · [Jesusita](sondage-jesusita.md).
 
 [Précédent · Canalisation, vent de col ou de vallée](col.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Ressaut hydraulique, décollement et rotor sous le vent](ressaut.md)

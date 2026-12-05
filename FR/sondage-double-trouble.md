@@ -28,6 +28,6 @@ Chercher du vent rapide au-dessus de la couche de surface et examiner le gradien
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 77 niveaux de température, jusqu’à 10 hPa. Dernier point de rosée exploité à 10 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2002-06-02+12%3A00%3A00&id=72501&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72501-200206021200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72501-200206021200.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2002-06-02+12%3A00%3A00&id=72501&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72501-200206021200.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72501-200206021200.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Rafales fortes et mélange vertical](rafales.md)

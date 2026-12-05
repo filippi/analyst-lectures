@@ -32,6 +32,6 @@ Pinto et ses collègues suivent un système convectif **extérieur** aux deux fe
 
 Suivre le bord bleu. Il passe d’abord sur A, puis sur B, puis sur la lisière. L’intervalle entre les deux stations informe sur son déplacement. Le noyau de pluie reste éloigné du feu dans cet exemple. [Figure fixe](../assets/figures/front-rafales.png) · [Vidéo MP4](../assets/figures/front-rafales.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/orages.py)
 
-**Radiosondages du rejeu.** [Escalos Fundeiros et Regadas](sondage-pedrogao.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#descente) · [Escalos Fundeiros et Regadas](sondage-pedrogao.md).
 
 [Précédent · Rafale descendante humide](microburst-humide.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Descendances et écoulement sortant d’une cellule issue du feu](sortie-pyroconvective.md)

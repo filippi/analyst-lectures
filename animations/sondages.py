@@ -418,7 +418,7 @@ def case_page(c, m, d):
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient {data['niveaux']} niveaux de température, jusqu’à {fmt(data['pression_sommet'])} hPa. Dernier point de rosée exploité à {fmt(data['sommet_humidite'])} hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · {m['archive']}]({m['url']}) · [Niveaux du profil en CSV](../assets/sondages/profils/{p}.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/{p}.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · {m['archive']}]({m['url']}) · [Niveaux du profil en CSV](../assets/sondages/profils/{p}.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/{p}.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 {links()}
 """

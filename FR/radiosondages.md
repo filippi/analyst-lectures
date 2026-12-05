@@ -2,6 +2,8 @@
 
 Choisir un cas pour ouvrir le diagramme thermodynamique, l’hodographe et l’interprétation du profil. La distance est mesurée entre le site de lâcher et le point du rejeu. Le délai relie l’heure du lâcher (Météo-France) ou du cycle nominal (archives internationales) à un repère d’analyse en UTC. Plusieurs foyers et plusieurs phénomènes peuvent partager une ascension.
 
+[Apprendre à lire le diagramme, du premier point jusqu’à la CAPE](lire-emagramme.md). Le film permet aussi de reprendre directement la [lecture d’une descente sous virga](lire-emagramme.md#descente).
+
 ## Lire les tracés et les parcelles
 
 La courbe rouge donne la température, la bleue le point de rosée. Les obliques droites sont les isothermes, les courbes ocre les adiabatiques sèches et les pointillés pâles des pseudo-adiabatiques saturées. La courbe noire en tirets suit l’ascension de la parcelle de surface en température virtuelle. Les plages colorées repèrent des écarts de flottabilité positive au-dessus du LFC et négative en dessous. Les aires affichées sur l’axe de pression servent à repérer les couches. SHARPpy intègre numériquement l’énergie. La courbe violette représente la descente saturée retenue pour la DCAPE.

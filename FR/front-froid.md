@@ -42,6 +42,6 @@ La séquence utilise l’heure d’été locale du Victoria (**AEDT, UTC + 11 h*
 
 Les points reprennent les températures et provenances du vent des stations automatiques du Bureau of Meteorology publiées par Cruz et al. (tableau A2, 16–19 h). Les traits verticaux marquent les passages identifiés dans les séries à plus haute fréquence (figure 3). Les barres reprennent les deux estimations de surface de la section 3.4.8. L’animation dévoile ces éléments à leur heure documentée. [Article et tableaux](https://doi.org/10.1016/j.foreco.2012.02.035) · [Données transcrites et script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/kilmore.py) · [Figure fixe](../assets/figures/kilmore.png) · [Vidéo MP4](../assets/figures/kilmore.mp4)
 
-**Radiosondages du rejeu.** [Kilmore East](sondage-kilmore.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#axes) · [Kilmore East](sondage-kilmore.md).
 
 [Précédent · Blocage et retour des pluies](blocage.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Rafales et mélange vertical](rafales.md)

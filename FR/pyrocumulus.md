@@ -32,6 +32,6 @@ Sur ces deux feux, Lareau et Clements combinent lidar mobile et radiosondages à
 
 Arrêter l’animation quand température et point de rosée se rejoignent. Le premier condensat apparaît à ce niveau dans ce modèle de parcelle idéalisé. La dilution réelle d’une colonne est documentée dans l’étude de Bald et Rocky. [Figure fixe](../assets/figures/panache_pyrocu.png) · [Vidéo MP4](../assets/figures/panache_pyrocu.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/panache_pyrocu.py)
 
-**Radiosondages du rejeu.** [Bald Fire](sondage-bald.md) · [Rocky Fire](sondage-rocky.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#condensation) · [Bald Fire](sondage-bald.md) · [Rocky Fire](sondage-rocky.md).
 
 [Précédent · Panache sec, ascendance et entraînement d’air ambiant](panache-sec.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Pyroconvection humide profonde et pyroCb](pyrocb.md)

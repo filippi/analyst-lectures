@@ -28,6 +28,6 @@ Lire la stabilité et le cisaillement le long des couches traversées par les co
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 88 niveaux de température, jusqu’à 16 hPa. Dernier point de rosée exploité à 16 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2006-11-22+00%3A00%3A00&id=94776&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/94776-200611220000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/94776-200611220000.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2006-11-22+00%3A00%3A00&id=94776&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/94776-200611220000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/94776-200611220000.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Regroupement de colonnes et combustion simultanée sur une grande profondeur](fusion-colonnes.md)

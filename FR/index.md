@@ -22,6 +22,8 @@ Comment un flanc devient-il une tête de feu ? Comment une colonne de fumée dev
 
 [Du panache sec au pyrocumulus](panache-pyrocu.md) · Suivre la condensation en animation, puis interpréter le sondage et les images de Saumos.
 
+[Lire un émagramme pour analyser un feu](lire-emagramme.md) · Film de formation en français avec exercices sur Yarnell Hill et Saumos.
+
 ## Documentation
 
 [Formations d’analystes incendie dans le monde (en anglais)](../documentation/index.md) · [Toute la documentation](documentation.md)

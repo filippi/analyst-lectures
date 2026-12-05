@@ -28,6 +28,6 @@ L’hodographe décrit le cisaillement ambiant. Chercher ensuite au radar l’ap
 
 Les hauteurs sont relatives au premier niveau mesuré de la station. Le calcul retient 110 niveaux de température, jusqu’à 8 hPa. Dernier point de rosée exploité à 8 hPa. Les valeurs « n.d. » signalent une grandeur non diagnostiquée.
 
-[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2021-08-17+00%3A00%3A00&id=72489&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72489-202108170000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72489-202108170000.png) · [Méthode SHARPpy et autres cas](radiosondages.md)
+[Bulletin source · University of Wyoming](https://weather.uwyo.edu/wsgi/sounding?datetime=2021-08-17+00%3A00%3A00&id=72489&type=TEXT%3ALIST&src=FM35) · [Niveaux du profil en CSV](../assets/sondages/profils/72489-202108170000.csv) · [Diagramme en pleine résolution](../assets/sondages/diagrammes/72489-202108170000.png) · [Lecture guidée de l’émagramme](lire-emagramme.md) · [Méthode SHARPpy et autres cas](radiosondages.md)
 
 [Tourbillon de feu et vortex de grande intensité](vortex-feu.md)

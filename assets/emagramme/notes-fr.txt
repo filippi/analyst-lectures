@@ -1,0 +1,74 @@
+00:00:00   La question
+Au-dessus d’un incendie, le ciel n’est pas un simple décor. Sa structure peut freiner une ascension, ou offrir une réserve de flottabilité. Comment lire cette structure dans un radiosondage, sans confondre ce qui est physiquement possible avec ce qui se produit réellement ? Construisons le raisonnement, du diagramme jusqu’à l’observation.
+
+00:00:16   Une coupe verticale
+Un radiosondage mesure la température, l’humidité et le vent pendant l’ascension d’un ballon. Un sondage de modèle décrit ces mêmes variables dans une prévision. Il faut donc toujours vérifier la source, le lieu et l’heure. Ici, nous utilisons un profil entièrement synthétique, construit pour expliquer les mécanismes. Aucune valeur ne décrit un incendie réel.
+
+00:00:33   Formats
+En Europe, on rencontre souvent l’émagramme : les températures constantes y sont verticales, avec la pression logarithmique. Le Skew-T incline ces isothermes. Voici exactement le même profil, transformé entre les deux représentations. Les données et la physique ne changent pas. Quant à SHARPpy, c’est un logiciel de tracé et de diagnostic, pas une troisième géométrie. Il faut identifier les axes du graphique affiché avant de lire ses courbes.
+
+00:00:54   Lire les coordonnées
+La pression diminue lorsque nous montons, mais les espacements ne sont pas linéaires : l’axe est logarithmique. Les températures se lisent le long des isobares, les horizontales. À cinq cents hectopascals, nous lisons ici moins quinze degrés. Pour comparer la température de l’air et celle d’une parcelle, restons sur une même horizontale, quelle que soit la représentation choisie.
+
+00:01:12   Température et humidité
+La courbe corail donne la température de l’air. La courbe turquoise donne le point de rosée : la température à laquelle cet air atteindrait la saturation par refroidissement à pression constante, sans modifier sa vapeur d’eau. Quand les deux courbes se rapprochent, l’air est proche de la saturation. Leur écart est un indice d’humidité relative, pas une mesure directe de la quantité d’eau. Les lignes vertes en tirets sont des isohumes : un même rapport de mélange, en grammes de vapeur par kilogramme d’air sec. Ce ne sont pas des lignes d’humidité relative constante.
+
+00:01:34   Reconnaître les couches
+Près du sol, notre température diminue rapidement avec l’altitude, presque comme une parcelle sèche. Puis, entre huit cent vingt-cinq et huit cents hectopascals, la température augmente légèrement : c’est une inversion. Une parcelle soulevée peut y devenir plus dense que son environnement. Cette couche freine l’ascension. Le gradient moyen sur trois kilomètres ne suffit pas à décrire ce verrou local.
+
+00:01:54   L’expérience de pensée
+Faisons maintenant une expérience de pensée. Nous prenons un petit volume d’air au sol, avec la température et le point de rosée du profil. Nous le soulevons, sans lui ajouter la chaleur du feu et sans mélange avec l’extérieur. Il s’ajuste à la pression ambiante, se dilate et se refroidit. La courbe jaune représente ce calcul. Elle ne représente pas une trajectoire de fumée.
+
+00:02:15   Avant la condensation
+Avant la saturation, la parcelle suit une adiabatique sèche. Son refroidissement vaut environ neuf virgule huit degrés par kilomètre. Le mot sèche signifie ici non saturée, et non dépourvue de vapeur d’eau. Les fines courbes de fond sont des chemins thermodynamiques de référence. La température de l’environnement, elle, peut suivre une tout autre pente.
+
+00:02:33   Le niveau de condensation
+Au niveau de condensation par soulèvement, le LCL, la parcelle atteint la saturation. Pour ce départ au sol, cela se produit vers deux virgule trois kilomètres au-dessus du sol. Dans un panache d’incendie, la chaleur, la vapeur d’eau et l’entraînement d’air extérieur modifient le trajet. Ce LCL environnemental ne donne donc pas automatiquement la base réelle d’un pyro-cumulus.
+
+00:02:54   Après la saturation
+Au-dessus du LCL, la condensation libère de la chaleur latente. Elle ralentit le refroidissement, sans l’annuler. La parcelle suit ici une pseudo-adiabatique : l’eau condensée est supposée retirée. Le gradient saturé n’est pas une constante universelle de six degrés par kilomètre. Il dépend de la température et de la pression. Notre calcul ne représente ni le mélange turbulent ni la charge en eau d’un vrai nuage.
+
+00:03:15   Comparer les densités
+Pour comprendre la flottabilité, comparons les densités à pression égale. L’air humide est moins dense que l’air sec à même température. Nous passons donc à la température virtuelle, qui tient compte de cet effet. Quand la température virtuelle de la parcelle dépasse celle de l’environnement, la flottabilité est positive. Les courbes se déplacent légèrement : nous comparons maintenant la grandeur qui intervient dans le calcul d’énergie.
+
+00:03:37   L’entrée en flottabilité positive
+Dans notre cas, la parcelle devient durablement plus chaude en température virtuelle que l’environnement vers trois virgule deux kilomètres : c’est le niveau de convection libre, le LFC retenu pour l’énergie. Un mécanisme doit d’abord permettre d’atteindre ce niveau. Le sondage ne prouve pas que le panache le franchira. Dans d’autres profils, le LFC peut coïncider avec le LCL, ou ne pas être défini.
+
+00:03:55   Le retour à l’équilibre
+Plus haut, les températures virtuelles se rejoignent à nouveau, vers douze kilomètres : c’est le niveau d’équilibre, l’EL. La flottabilité y devient nulle, puis négative. Ce n’est ni une hauteur garantie pour la fumée ni un maximum absolu : une ascendance peut dépasser son niveau d’équilibre par inertie. Si le sondage s’arrête trop bas, cet équilibre peut rester indéterminé.
+
+00:04:12   L’inhibition
+La zone violette montre les contributions de flottabilité négative avant le LFC. L’intégrale donne ici une CIN d’environ moins cent trente-deux joules par kilogramme. C’est une inhibition pour cette parcelle précise. On ne peut pas convertir cette valeur en puissance de feu à fournir : la géométrie de la source, le mélange et la dynamique exigent un modèle de panache adapté.
+
+00:04:35   L’énergie disponible
+Entre le LFC et l’EL, la zone corail matérialise la flottabilité positive. La CAPE vaut ici environ trois mille cent trente-sept joules par kilogramme. Elle décrit une énergie potentielle, avec les hypothèses de notre parcelle. Elle ne donne ni la probabilité d’un pyro-cumulonimbus, ni l’intensité du feu, ni la vitesse réelle de son ascendance. Une réserve n’est disponible que si la dynamique permet de l’exploiter.
+
+00:04:58   Revenir au feu réel
+Revenons au feu réel. La source apporte de la chaleur et de la vapeur d’eau. En montant, le panache entraîne de l’air extérieur ; le vent le transporte et le déforme. Les hydrométéores modifient aussi sa densité et son énergie. Voilà pourquoi la courbe jaune reste une référence de l’environnement. Simuler une colonne couplée feu-atmosphère demande d’autres informations et d’autres équations.
+
+00:05:15   Ajouter un petit feu
+Ajoutons maintenant un petit feu. Il chauffe localement l’air à sa source. Sur le diagramme, à pression égale, une température plus élevée déplace le point de départ vers la droite. Nous calculons trois ascensions : sans chauffage, puis avec trois et six degrés de plus. Ces écarts sont une expérience de pensée, pas la traduction de puissances de feu. Le profil ambiant reste fixé : nous modifions la parcelle à la source, pas toute l’atmosphère.
+
+00:05:39   Chauffer n’est pas saturer
+Attention au piège : dans cette expérience, nous ajoutons seulement de la chaleur. La quantité de vapeur d’eau initiale reste la même. La température augmente, mais pas le point de rosée initial. L’air doit donc davantage se refroidir pour saturer ; le niveau de condensation de cette parcelle monte. Dans un vrai incendie, la combustion et les combustibles apportent aussi de la vapeur d’eau. Chaleur et humidité jouent ensemble. Réchauffer ne veut pas automatiquement dire former un nuage plus bas.
+
+00:06:01   La couche limite répond
+À proximité du feu, cette flottabilité alimente une ascendance qui entraîne de l’air extérieur. Le brassage peut modifier localement la température, l’humidité et la structure de la couche limite. Mais l’entraînement dilue aussi l’excès thermique : une vraie colonne ne suit pas une adiabatique isolée. L’inversion peut limiter les échanges, ou être modifiée si le forçage et l’évolution de l’environnement le permettent. Ce schéma montre les mécanismes. Il ne calcule ni une nouvelle hauteur de couche limite, ni le franchissement d’un verrou.
+
+00:06:19   Construire une analyse
+Notre analyse suit quatre questions. Le potentiel : une inversion sépare la basse couche d’une réserve de flottabilité. Les déclencheurs possibles : une évolution de la couche limite, une convergence ou une modification du feu. Les observables : croissance de la colonne, condensation, signatures radar et satellite, vent de surface. Les conséquences possibles restent conditionnelles : nous les révisons avec les observations. Aucun ordre tactique ne découle de ce seul profil.
+
+00:06:39   La bonne phrase de briefing
+Un briefing cohérent serait : ce profil synthétique présente une basse couche à fort refroidissement vertical, puis une inhibition. Une réserve de flottabilité existe au-dessus, pour la parcelle de surface retenue. Son exploitation par un incendie reste à établir par la dynamique du panache et les observations. Ne mélangeons jamais les valeurs d’une parcelle de surface avec celles d’une parcelle mélangée ou la plus instable.
+
+00:06:56   À retenir
+Retenir les niveaux et les énergies pour la parcelle choisie. Reprendre ensuite la lecture sur une ascension observée, en vérifiant la distance et l’heure du lâcher.
+
+00:07:16   Descendre sous une averse
+Phoenix, cycle de 12 h UTC, à 115 km du feu. La DCAPE de 1 879 J/kg correspond à une descente saturée calculée sur ce profil régional. Une couche sèche sous la base favorise l’évaporation si des précipitations la traversent. Pour établir la rafale au sol, confronter le radar aux stations et à la chronologie du feu.
+
+00:07:43   Exercice de saumos
+De 1 000 à 1 250 mètres d’altitude, la médiane des écarts de température et de point de rosée vaut 40,4 degrés. De 2 750 à 3 000 mètres, elle vaut 11,6 degrés. Même cette couche plus humide reste sous-saturée. Une source suffisamment chaude peut poursuivre sa montée. Il faut une observation de la colonne pour qualifier la condensation.
+
+00:08:11   Confronter aux images
+La mosaïque MODIS est un produit quotidien. L’heure de 15 h UTC appartient au signalement sur imagerie visible. L’écart entre les courbes du ballon avait motivé un scénario. L’observation d’un bourgeonnement rattaché à la colonne apporte un élément indépendant. La profondeur du nuage, la présence de glace et les éclairs exigent leurs propres observations.

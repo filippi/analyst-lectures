@@ -32,6 +32,6 @@ La reconstitution du NIST documente des sautes jusqu’à **6,3 km** dans la zon
 
 Suivre les deux fragments jusqu’au dépôt. Les courbes illustrent deux durées de vol. Elles ne calculent ni la combustion en vol ni la probabilité d’allumage. [Figure fixe](../assets/figures/brandons.png) · [Vidéo MP4](../assets/figures/brandons.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/rotation.py)
 
-**Radiosondages du rejeu.** [Camp Fire (Concow et Paradise)](sondage-camp.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#panache) · [Camp Fire (Concow et Paradise)](sondage-camp.md).
 
 [Précédent · Rouleaux horizontaux liés au feu](rouleaux-feu.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Pluie de brandons, sautes multiples et coalescence](sautes-multiples.md)

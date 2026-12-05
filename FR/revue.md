@@ -90,4 +90,4 @@ Ces expressions ciblent en priorité les liaisons encore peu documentées entre 
 | Sautes, rotation et propagation latérale | `(wildfire OR bushfire) AND ("firebrand lofting" OR "mass spotting" OR "vorticity-driven lateral spread" OR "junction fire" OR "horizontal roll vortices") AND (observation OR reconstruction OR experiment)` |
 | Littérature francophone et cas européens | `("feu de forêt" OR "incendie de végétation") AND ("ressaut hydraulique" OR "vent sous le vent" OR "vent de vallée" OR "courant de densité" OR pyroconvection OR brandons OR "sautes de feu")` |
 
-**Radiosondages du rejeu.** [Rognac](sondage-rognac.md).
+**Radiosondages du rejeu.** [Lecture guidée du diagramme](lire-emagramme.md#axes) · [Rognac](sondage-rognac.md).
