@@ -2,6 +2,8 @@
 
 Au-dessus d’un feu, la fumée rend l’ascendance visible bien avant qu’un nuage se forme. Pour l’analyste, la question est de savoir si une partie de l’air qui monte atteint la saturation et où apparaissent les premières gouttelettes. Trois étapes permettent de passer d’une hypothèse sur le profil atmosphérique à un diagnostic sur le feu.
 
+Ce rejeu de Saumos accompagne deux fiches du catalogue. [Panache sec et entraînement](panache-sec.md) · [Condensation et pyrocumulus](pyrocumulus.md)
+
 ## Avant · Jusqu’où la colonne peut-elle monter ?
 
 **Panache sec.** Le feu réchauffe l’air. À pression comparable, le mélange chaud est moins dense que l’air environnant et s’élève par flottabilité. « Sec » décrit ici son état **sous-saturé**. Il contient de la vapeur d’eau et des particules de fumée. En montant, il se détend, se refroidit et incorpore de l’air extérieur. Une couche stable peut freiner sa montée. Le vent peut l’incliner et favoriser sa dilution. Une colonne haute et turbulente peut donc rester sèche. Elle peut déjà soulever des brandons. [Lareau et Clements, 2017](bibliographie.md#r18) · [Moisseeva et Stull, 2021](bibliographie.md#r19)

@@ -1,6 +1,6 @@
 # Bibliographie annotée
 
-Les 66 notices sont regroupées par sujet. Chaque annotation précise le type de travail et sa contribution au cours. Le lien conduit à la publication ou à sa notice institutionnelle. Les noms de tous les auteurs figurent dans le [fichier BibTeX](../references.bib). [Catalogue](phenomenes.md) · [Revue scientifique](revue.md)
+Les 67 notices sont regroupées par sujet. Chaque annotation précise le type de travail et sa contribution au cours. Le lien conduit à la publication ou à sa notice institutionnelle. Les noms de tous les auteurs figurent dans le [fichier BibTeX](../references.bib). [Catalogue](phenomenes.md) · [Revue scientifique](revue.md)
 
 ## Synthèses et classifications
 
@@ -183,6 +183,14 @@ Expériences et modélisation · flammes. Explique le rôle du contact intermitt
 **R39 · Singh et al. (2023).** Intermittent fireline behaviour over porous vegetative media in different crossflow conditions  
 *International Journal of Wildland Fire, 32 (6), 998–1010.*  
 Expériences · écoulement transversal. Étudie l’intermittence du front de flamme dans différentes conditions de ventilation. [Publication](https://doi.org/10.1071/wf22153)
+
+<a id="r67"></a>
+
+**R67 · Frankman et al. (2013).** Measurements of convective and radiative heating in wildland fires
+
+*International Journal of Wildland Fire, 22, 157–167.*
+
+Mesures de terrain. Le tableau 1 situe les capteurs. La figure 4c compare les échanges convectifs et radiatifs sous le feu de cimes de Rat Creek. [Publication](https://doi.org/10.1071/WF11097)
 
 <a id="r18"></a>
 

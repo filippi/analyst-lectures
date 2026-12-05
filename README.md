@@ -45,6 +45,7 @@ python animations/kilmore.py
 python animations/couche_limite.py
 python animations/relief.py
 python animations/lahaina.py
+python animations/convection_feu.py
 python scripts/build.py
 ```
 

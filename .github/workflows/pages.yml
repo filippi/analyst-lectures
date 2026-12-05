@@ -38,6 +38,7 @@ jobs:
           python animations/couche_limite.py
           python animations/relief.py
           python animations/lahaina.py
+          python animations/convection_feu.py
       - name: Construire le site et vérifier ses liens
         run: python scripts/build.py
       - uses: actions/upload-pages-artifact@v3
