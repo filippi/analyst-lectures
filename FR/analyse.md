@@ -1,10 +1,12 @@
 # Démarche d’analyse
 
-À chaque étape, garder trois repères communs entre analystes, une heure avec son fuseau, un secteur du feu et la source de l’information. Une variation du vent et une accélération de la lisière sont deux événements à dater séparément.
+Commencer par la fiche de l’événement thermique dans Tabula Caloris. Conserver son nom et son identifiant sur chaque carte et dans la chronologie. Pour chaque renseignement, noter le secteur du feu, la source et l’heure avec son fuseau. [Carte Tabula Caloris](https://forefire.univ-corse.fr/tabula-caloris/index.html?view=map) · [Exemple de Saumos et suivi du regroupement](instruments.md#ouvrir-et-suivre-un-événement-dans-tabula-caloris)
+
+Une variation du vent et une accélération de la lisière sont deux événements à dater séparément.
 
 ## Avant · Quels phénomènes sont possibles ?
 
-À **H − 12 h**, repérer les évolutions susceptibles de changer le régime du feu dans la période étudiée. À **H − 2 h**, reprendre la prévision avec les observations déjà disponibles. Pour chaque hypothèse, préciser le secteur concerné, la fenêtre temporelle, le changement attendu et le renseignement qui conduirait à la réviser. Ces deux échéances servent de repères pour l’exercice.
+À **H − 12 h**, repérer les évolutions susceptibles de changer le régime du feu dans la période étudiée. À **H − 2 h**, reprendre la prévision avec les observations déjà disponibles. Pour chaque hypothèse, préciser le secteur concerné, la fenêtre temporelle, le changement attendu et le renseignement qui conduirait à la réviser. Ces deux échéances servent de repères pour l’exercice. [Choisir entre prévision atmosphérique, ForeFire sous vent imposé et calcul couplé](prevision.md)
 
 ## Pendant · Le phénomène s’active-t-il ?
 

@@ -11,8 +11,10 @@ Comment un flanc devient-il une tête de feu ? Comment une colonne de fumée dev
 
 - [Phénomènes dangereux](phenomenes.md)
   Comprendre ce qui change la vitesse, la direction ou le mode de propagation.
-- [Instruments et observations](instruments.md)
-  Choisir un point de vue sur le feu et connaître les limites de chaque mesure.
+- [Instruments, mesures et produits](instruments.md)
+  Partir de la fiche du feu dans Tabula Caloris, puis relier points chauds, colonne radar et mesures de terrain.
+- [Outils de prévision](prevision.md)
+  Choisir une prévision météo, une projection locale de lisière ou une simulation couplée feu–atmosphère.
 - [Démarche d’analyse](analyse.md)
   Anticiper les évolutions possibles, suivre leur activation et établir leurs conséquences.
 
