@@ -1,6 +1,6 @@
 # Démarche d’analyse
 
-Commencer par la fiche de l’événement thermique dans Tabula Caloris. Conserver son nom et son identifiant sur chaque carte et dans la chronologie. Pour chaque renseignement, noter le secteur du feu, la source et l’heure avec son fuseau. [Carte Tabula Caloris](https://forefire.univ-corse.fr/tabula-caloris/index.html?view=map) · [Exemple de Saumos et suivi du regroupement](instruments.md#ouvrir-et-suivre-un-événement-dans-tabula-caloris)
+Commencer par la fiche de l’événement thermique dans Tabula Caloris. Conserver son nom et son identifiant sur chaque carte et dans la chronologie. Pour chaque renseignement, noter le secteur du feu, la source et l’heure avec son fuseau. [Carte Tabula Caloris](https://forefire.univ-corse.fr/tabula-caloris/index.html?view=map) · [Exemple de Saumos et suivi du regroupement](instruments.md#tabula-caloris)
 
 Une variation du vent et une accélération de la lisière sont deux événements à dater séparément.
 

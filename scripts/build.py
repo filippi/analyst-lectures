@@ -46,9 +46,15 @@ def relative(file, page):
     return os.path.relpath(file, page.parent)
 
 
-def write_page(out, lang, slug, pages):
+DOCS_NAV = {"index": "Around the world", "training": "Courses", "diagnostics": "Diagnostics",
+            "lectures": "Lectures and labs", "quest": "Analyst quest"}
+
+
+def write_page(out, section, slug, files, editions):
+    shared = section == "documentation"
+    lang = "en" if shared else section
     labels = LANGUAGES[lang]
-    md = pages[lang][slug]
+    md = files[slug]
     body = subprocess.check_output([
         "pandoc", "-f", "gfm+raw_html", "-t", "html5", "--wrap=none",
         "--lua-filter", str(CONFIG / "liens.lua"), str(md)
@@ -58,23 +64,27 @@ def write_page(out, lang, slug, pages):
     titles = [t for tag, _, t in parsed.headings if tag == "h1"]
     if len(titles) != 1:
         raise ValueError(f"{md} doit avoir exactement un titre de niveau 1.")
-    page = out / lang / (slug + ".html")
+    page = out / section / (slug + ".html")
     page.parent.mkdir(parents=True, exist_ok=True)
     nav = []
-    for key, label in labels["navigation"].items():
-        if key in pages[lang]:
+    if shared:
+        nav.append('<a href="../en/documentation.html">Documentation</a>')
+    for key, label in (DOCS_NAV if shared else labels["navigation"]).items():
+        if key in files:
             current = ' aria-current="page"' if key == slug else ""
-            url = relative(out / lang / (key + ".html"), page)
+            url = relative(out / section / (key + ".html"), page)
             nav.append(f'<a href="{url}"{current}>{escape(label)}</a>')
-    editions = []
+    switches = ['<span>Course editions</span>'] if shared else []
     alternates = []
-    for code, files in pages.items():
-        if slug not in files:
+    for code, chapters in editions.items():
+        target = "documentation" if shared else slug
+        if target not in chapters:
             continue
-        url = relative(out / code / (slug + ".html"), page)
+        url = relative(out / code / (target + ".html"), page)
         name = escape(LANGUAGES[code]["nom"])
-        alternates.append(f'<link rel="alternate" hreflang="{code}" href="{url}">')
-        editions.append(f'<span lang="{code}">{name}</span>' if code == lang else
+        if not shared:
+            alternates.append(f'<link rel="alternate" hreflang="{code}" href="{url}">')
+        switches.append(f'<span lang="{code}">{name}</span>' if code == lang and not shared else
                         f'<a lang="{code}" hreflang="{code}" href="{url}">{name}</a>')
     rail = ""
     if slug != "index":
@@ -89,7 +99,7 @@ def write_page(out, lang, slug, pages):
         base=relative(out,page), home=relative(out/lang/"index.html", page),
         page_class=("home" if slug=="index" else "lesson") + (" with-rail" if rail else ""),
         skip=escape(labels["contenu"]), source_label=escape(labels["sources"]),
-        nav="".join(nav), languages="".join(editions), alternates="".join(alternates),
+        nav="".join(nav), languages="".join(switches), alternates="".join(alternates),
         rail=rail, body=body))
 
 
@@ -128,13 +138,25 @@ def build(out):
         raise ValueError("Édition française manquante.")
     for code, files in pages.items():
         for slug in files:
-            write_page(out, code, slug, pages)
+            write_page(out, code, slug, files, pages)
+    guide = {p.stem: p for p in (ROOT / "documentation").glob("*.md")}
+    for slug in guide:
+        write_page(out, "documentation", slug, guide, pages)
+    # Préserver les anciens liens vers le guide et les ancres partagées.
+    for slug in DOCS_NAV.keys() - {"index"}:
+        target = f"../documentation/{slug}.html"
+        (out / "en" / f"{slug}.html").write_text(
+            '<!doctype html><html lang="en"><meta charset="utf-8"><title>Documentation</title>'
+            f'<link rel="canonical" href="{target}">'
+            f'<script>location.replace("{target}"+location.search+location.hash)</script>'
+            f'<meta http-equiv="refresh" content="0;url={target}">'
+            f'<a href="{target}">Open the resource guide</a></html>')
     (out / "index.html").write_text('<!doctype html><html lang="fr"><meta charset="utf-8">'
         '<meta http-equiv="refresh" content="0;url=fr/index.html"><title>Météorologie des feux</title>'
         '<a href="fr/index.html">Accéder au cours en français</a></html>')
     (out / ".nojekyll").touch()
     validate(out)
-    print(f"{sum(map(len,pages.values()))} pages de cours validées ({', '.join(pages)}).")
+    print(f"{sum(map(len,pages.values()))} pages de cours et {len(guide)} pages de documentation validées ({', '.join(pages)}).")
 
 
 if __name__ == "__main__":

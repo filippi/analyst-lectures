@@ -22,8 +22,8 @@ Comment un flanc devient-il une tête de feu ? Comment une colonne de fumée dev
 
 [Du panache sec au pyrocumulus](panache-pyrocu.md) · Suivre la condensation en animation, puis interpréter le sondage et les images de Saumos.
 
-## Approfondir
+## Documentation
+
+[Formations d’analystes incendie dans le monde (en anglais)](../documentation/index.md) · [Toute la documentation](documentation.md)
 
 La revue confronte les mécanismes physiques aux observations de terrain, aux expériences et aux simulations. Chaque notice bibliographique précise ce que l’étude apporte à l’analyse. [Lire la revue scientifique](revue.md) · [Consulter les 60 références](bibliographie.md)
-
-[International fire weather training and resources (English)](../EN/index.md)

@@ -1,0 +1,22 @@
+# Prever a evolução de um incêndio
+
+A ficha do Tabula Caloris mostra nova atividade. Que vento chegará ao setor? Onde poderá estar o perímetro daqui a uma hora com esse vento? Poderá o próprio fogo alterar o vento o suficiente para mudar essa trajetória? Cada pergunta exige um cálculo diferente.
+
+## Escolher o modelo e a escala
+
+As distâncias e os prazos indicados são **ordens de grandeza para escolher o domínio e o horizonte da previsão**. A dimensão do domínio, o espaçamento da malha e a precisão da previsão são propriedades distintas.
+
+| Pergunta | Ferramenta e dados de entrada | Onde e quando observar |
+|---|---|---|
+| **Que condições meteorológicas chegarão ao incêndio?** | Usar a previsão atmosférica. Localizar a cavada ou a frente numa carta sinóptica. Um modelo de área limitada como o AROME detalha o vento, os perfis de humidade, a convecção ambiental e o intervalo previsto para a mudança de vento. Confrontar com estações e sondagens. | Para o contexto, várias centenas de quilómetros e um a alguns dias. Para as próximas horas, algumas dezenas de quilómetros em redor do incêndio e a barlavento. Uma brisa ou trovoada externa pode afetar o fogo sem ser gerada por ele. |
+| **Para onde avançará o perímetro se a previsão do vento se confirmar?** | **ForeFire sem acoplamento.** Inicializar a frente com um perímetro datado, especificar relevo e combustível e impor um vento que pode variar no espaço e no tempo. Comparar duas direções ou horas de mudança. As isócronas indicam as posições sucessivas calculadas do perímetro. | Do flanco ativo até alguns quilómetros a sotavento, nas próximas dezenas de minutos a algumas horas. A precisão depende do perímetro inicial, do vento imposto e da lei de propagação. |
+| **A coluna modificará o vento que impulsiona o incêndio?** | **ForeFire acoplado ao Meso-NH.** A frente liberta calor e humidade para a atmosfera. O modelo atmosférico calcula a resposta do vento e devolve o vento modificado ao modelo de fogo. Esta retroação permite estudar a convergência para a coluna, a sua inclinação e as alterações na propagação induzidas pelo incêndio. | Observar o perímetro, as camadas baixas, toda a altura da coluna e a zona a sotavento nos minutos ou horas seguintes. Escolher um domínio com extensão vertical suficiente. A convecção húmida exige também representar a condensação e a microfísica das nuvens. |
+
+[ARPEGE e AROME, Météo-France](https://education.meteofrance.fr/meteo-a-z/les-modeles-de-prevision-meteo) · [Código e exemplos do ForeFire](https://github.com/forefireAPI/forefire) · [Acoplamento e fluxos trocados, Meso-NH](https://mesonh.cnrs.fr/wildfire/) · [Avaliação com a experiência instrumentada FireFlux](https://www.sciencedirect.com/science/article/pii/S1540748912003148)
+
+## Exercício · Uma mudança de vento e dois cenários para o perímetro
+
+1. **Fixar o ponto de partida.** Abrir a ficha e registar o identificador e a hora UTC do último perímetro conhecido. Se forem usados pontos quentes para inicializar o fogo, identificar os troços de posição incerta. Registar o ciclo do modelo meteorológico, as horas de validade e quando o resultado ficou disponível. [Explorar a ficha de Saumos](https://forefire.univ-corse.fr/tabula-caloris/event.html?AYTdsIBqYKA)
+2. **Isolar o efeito do vento previsto.** Com o mesmo perímetro inicial, comparar duas trajetórias do ForeFire com vento imposto. Introduzir a mudança à hora prevista numa e mais tarde na outra. Identificar o flanco em que divergem e quando uma estação a barlavento permitiria distinguir os cenários.
+3. **Testar a retroação do fogo.** Para estudar a entrada de ar na coluna, comparar uma simulação acoplada com outra sem retroação. Manter o relevo, o estado atmosférico e o incêndio inicial tão semelhantes quanto possível. Examinar o vento junto ao perímetro e um corte transversal da coluna. Confrontar a diferença calculada com as observações. [Exemplo ilustrado do ForeFire com e sem acoplamento, Universidade da Córsega](https://ricerca.universita.corsica/article.php?id_art=2140&id_rub=572)
+4. **Verificar à hora de validade.** Confrontar a mudança de vento com as estações e as isócronas com perímetros datados. Comparar a estrutura simulada da coluna com imagens de satélite e cortes de radar, indicando o que cada sensor deteta. Uma trajetória correta pode resultar de erros que se compensam e deixa por verificar o mecanismo atmosférico. [Produtos de observação](instruments.md) · [Modelação acoplada em Waroona](bibliographie.md#r55)

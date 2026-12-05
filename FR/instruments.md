@@ -2,6 +2,8 @@
 
 Pour étudier un incendie, ouvrir sa fiche dans **Tabula Caloris**. Associer le nom usuel du feu à l’identifiant unique de cette fiche. Cet identifiant désigne un ensemble de points chauds proches dans l’espace et dans le temps. À Saumos, on peut ainsi poser une question précise à deux instruments très différents. Où le satellite détecte-t-il de l’activité au sol, et jusqu’à quelle altitude le radar détecte-t-il des particules au-dessus de ce secteur ? [Carte des événements](https://forefire.univ-corse.fr/tabula-caloris/index.html?view=map) · [Fiche de Saumos](https://forefire.univ-corse.fr/tabula-caloris/event.html?AYTdsIBqYKA)
 
+<a id="tabula-caloris"></a>
+
 ## Ouvrir et suivre un événement dans Tabula Caloris
 
 1. **Repérer une nouvelle activité thermique.** Sur la carte, sélectionner la période et le secteur. Examiner l’heure d’acquisition, le capteur et les détections précédentes. Une première détection date le premier signal visible par ce capteur. Un passage tardif, un nuage ou une source chaude industrielle peuvent changer son interprétation.

@@ -1,6 +1,70 @@
 {
-  "fr": {"nom":"Français","cours":"Météorologie des feux","sommaire":"Dans cette page","sources":"Sources du cours","contenu":"Aller au contenu","navigation":{"index":"Accueil","phenomenes":"Phénomènes","instruments":"Instruments","prevision":"Prévision","analyse":"Démarche","revue":"Revue","bibliographie":"Bibliographie"}},
-  "es": {"nom":"Español","cours":"Meteorología de incendios","sommaire":"En esta página","sources":"Fuentes del curso","contenu":"Ir al contenido","navigation":{"index":"Inicio","phenomenes":"Fenómenos","instruments":"Instrumentos","analyse":"Método","revue":"Revisión","bibliographie":"Bibliografía"}},
-  "en": {"nom":"English","cours":"Fire meteorology","sommaire":"On this page","sources":"Course sources","contenu":"Skip to content","navigation":{"index":"Resource guide","training":"Courses","diagnostics":"Diagnostics","lectures":"Lectures and labs","quest":"Analyst quest","phenomenes":"Phenomena","instruments":"Instruments","analyse":"Analysis","revue":"Review","bibliographie":"References"}},
-  "pt": {"nom":"Português","cours":"Meteorologia dos incêndios","sommaire":"Nesta página","sources":"Fontes do curso","contenu":"Ir para o conteúdo","navigation":{"index":"Início","phenomenes":"Fenómenos","instruments":"Instrumentos","analyse":"Método","revue":"Revisão","bibliographie":"Bibliografia"}}
+  "fr": {
+    "nom": "Français",
+    "cours": "Météorologie des feux",
+    "sommaire": "Dans cette page",
+    "sources": "Sources du cours",
+    "contenu": "Aller au contenu",
+    "navigation": {
+      "index": "Accueil",
+      "phenomenes": "Phénomènes",
+      "instruments": "Instruments",
+      "prevision": "Prévision",
+      "analyse": "Démarche",
+      "documentation": "Documentation",
+      "revue": "Revue",
+      "bibliographie": "Bibliographie"
+    }
+  },
+  "es": {
+    "nom": "Español",
+    "cours": "Meteorología de incendios",
+    "sommaire": "En esta página",
+    "sources": "Fuentes del curso",
+    "contenu": "Ir al contenido",
+    "navigation": {
+      "index": "Inicio",
+      "phenomenes": "Fenómenos",
+      "instruments": "Instrumentos",
+      "prevision": "Predicción",
+      "analyse": "Método",
+      "documentation": "Documentación",
+      "revue": "Revisión",
+      "bibliographie": "Bibliografía"
+    }
+  },
+  "en": {
+    "nom": "English",
+    "cours": "Fire meteorology",
+    "sommaire": "On this page",
+    "sources": "Course sources",
+    "contenu": "Skip to content",
+    "navigation": {
+      "index": "Home",
+      "phenomenes": "Phenomena",
+      "instruments": "Instruments",
+      "prevision": "Forecasting",
+      "analyse": "Analysis",
+      "documentation": "Documentation",
+      "revue": "Review",
+      "bibliographie": "References"
+    }
+  },
+  "pt": {
+    "nom": "Português",
+    "cours": "Meteorologia dos incêndios",
+    "sommaire": "Nesta página",
+    "sources": "Fontes do curso",
+    "contenu": "Ir para o conteúdo",
+    "navigation": {
+      "index": "Início",
+      "phenomenes": "Fenómenos",
+      "instruments": "Instrumentos",
+      "prevision": "Previsão",
+      "analyse": "Método",
+      "documentation": "Documentação",
+      "revue": "Revisão",
+      "bibliographie": "Bibliografia"
+    }
+  }
 }
