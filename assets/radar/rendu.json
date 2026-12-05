@@ -2,7 +2,7 @@
   "sources": {
     "animations/film_chapitres.py": "ff377c6f4c94c16a4d7afd2650fb2ec5e30fa2e6af6d1e722c96fb093ce627ac",
     "animations/radar/film.py": "8b9de3841525257bdb7b006ea9c336f03e607cdce97261b01cc4b1802e036c88",
-    "animations/radar/planches.py": "1eee807778849f510d67b696ade276de50b791c449af98fb7ff19847acf13769",
+    "animations/radar/planches.py": "201695ccf159fd70bae20ed84dc3328eb4ce15eba2f7eaf649c277dd9e2c3d24",
     "animations/radar/scenario.py": "2ec7fdc4f88771620d25a7356155e5cd682f978b39fd7cf8af8b6a7bd3f79eb9",
     "animations/render_radar.py": "7e37adfd2561f54d9b8bee26c80b94aa13021ad0da691cce9fc073e80a75fb78",
     "animations/requirements.txt": "d5c69bbac348758358d100ff982ecf8cc764c0d619a59842af160c328e5d1228",
@@ -12,13 +12,13 @@
     "assets/radar/tours.csv": "5cc407ed029df499d4fe8b0a4a4ce701b2577bdc4b48a13d538680113f19f6ca"
   },
   "produits": {
-    "assets/radar/apercu.jpg": "ef86d1bf795e8eb7951f2cfcb8040f6949c4e8ec2b6ffec22ceaa29b74f5d38a",
+    "assets/radar/apercu.jpg": "e8b6b1eee8bcb7f3f86742f01b0221587118204679625d0078d4398c3495aa37",
     "assets/radar/chapitres.vtt": "d6230fc2216b8664fec579fd9973e437209efd125bb6af202be783094eb7c5b3",
     "assets/radar/chronogramme.png": "fdaaf43401fd9f05fcb2ee73182b863b7b9556e22b04915d3ff62861c6aa232f",
     "assets/radar/commentaire-fr.vtt": "a69ce2aecb820d5a1e3eb9f0e7e389fd1fcb2e6c1e4b587070bdde1f0d02b22a",
-    "assets/radar/lecture.mp4": "6c2aabcb1f155509a0b521da3acbe4ebe7a99d479126a04dbace17c55a7760ab",
+    "assets/radar/lecture.mp4": "ac285a868f56cf3251da5ca9121439825a601afd40105d28cb2b3042b3f26719",
     "assets/radar/notes-fr.txt": "28f6fee5b9c7cc587a0caa6830be0cab33e083deff2f77a03322175dbfce28c7",
-    "assets/radar/trois-moments.png": "6ca4c1ce1fff6136c76d6729ccd0924a021ce29031c596cc28cde603938e8840"
+    "assets/radar/trois-moments.png": "ec01dead2fa9e7ffc3b144a4b613e6c9db5a725ccf24c2762a9ef20bb86684ee"
   },
   "chronologie": [
     [

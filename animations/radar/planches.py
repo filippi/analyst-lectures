@@ -130,10 +130,12 @@ def map_panel(fig, ax, key, *, threshold=5, marker=False, disk=False):
 def map_row(keys, *, marker=False, disk=False, threshold=5):
     fig = plt.figure(figsize=(12.7, 4.35))
     # Une largeur physique constante facilite la comparaison entre transitions.
-    centers = {1: [0.50], 2: [0.29, 0.71], 3: [0.17, 0.50, 0.83]}[len(keys)]
-    for center, key in zip(centers, keys):
+    centers = {1: [0.50], 2: [0.29, 0.71], 3: [0.196, 0.514, 0.832]}[len(keys)]
+    for index, (center, key) in enumerate(zip(centers, keys)):
         ax = fig.add_axes([center - 0.123, 0.14, 0.233, 0.68])
         map_panel(fig, ax, key, marker=marker, disk=disk, threshold=threshold)
+        if index:
+            ax.set_ylabel("")
     return fig
 
 
