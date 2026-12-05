@@ -23,6 +23,8 @@ Ouvrir [l’aperçu local](http://localhost:8000/). Le générateur vérifie les
 
 Le [cours radar sur Saumos](FR/lire-radar.md) associe le film Manim, les fenêtres radar et un contrôle des hauteurs sur les 480 tours natifs. [Rendu et reproduction des mesures](animations/radar/README.md)
 
+Le [rejeu synoptique de Saumos](FR/lire-situation-synoptique.md) associe huit bulletins, les pictogrammes du catalogue, les fréquences GEFS et la vérification en station. [Données et reproduction du film](animations/synoptique/README.md)
+
 ## Traduire
 
 La configuration [des langues](site/langues.json) prévoit le français, l’espagnol, l’anglais et le portugais. Les quatre éditions sont disponibles. Traduire les nouvelles pages en conservant leur chemin relatif, par exemple `ES/analyse.md` et `PT/analyse.md`. Les titres et le texte du lien peuvent être traduits librement. Les ancres bibliographiques explicites, par exemple `r26`, restent communes. Pendant une traduction partielle, un lien explicite vers `../FR/chapitre.md` peut renvoyer à la source française.

@@ -26,6 +26,8 @@ Comment un flanc devient-il une tête de feu ? Comment une colonne de fumée dev
 
 [Lire un volume radar de feu](lire-radar.md) · Suivre la colonne de Saumos dans les tours de Bordeaux et de Momuy.
 
+[Lire la situation synoptique](lire-situation-synoptique.md) · Huit bulletins à Saumos pour passer des cartes européennes aux phénomènes possibles sur le feu.
+
 ## Documentation
 
 [Formations d’analystes incendie dans le monde (en anglais)](../documentation/index.md) · [Toute la documentation](documentation.md)

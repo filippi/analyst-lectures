@@ -1,0 +1,44 @@
+00:00:00   Trente jours avant le feu
+La moyenne des maximales atteint 34,97 °C contre 26,65 °C. Le cumul de pluie est de 24,2 mm pour une référence de 49,45 mm. Ce contexte stationnel dure plusieurs semaines. L’échéance d’une bascule relève des cartes de prévision.
+
+00:00:24   Situer le blocage atlantique
+Reconstruction ERA5T à 12 UTC. Les points teintés vérifient les deux critères de gradient indiqués dans la fiche. Une dorsale devient un candidat au blocage si l’inversion présente une emprise et une persistance. Du 18 au 22, 380 cases satisfont le test chaque jour. Le 24, le domaine ne compte plus que 31 cases détectées. Saumos reste à l’est du signal.
+
+00:00:59   Lire trois champs sur une carte prévue
+Ces cartes proviennent du contrôle GEFS initialisé le 24 à 12 UTC. Approfondissement dépressionnaire au nord de l’Europe et refroidissement sur le Sud-Ouest français sont deux évolutions distinctes. Chercher les contrastes thermiques et la bascule en station avant de dater un passage frontal sur le feu.
+
+00:01:35   Suivre le déplacement de la dépression
+Le contrôle GEFS place un minimum intérieur vers 3,5° O et 62,5° N à 05 h, puis 4° E et 64,5° N à 23 h de Paris. Les isobares et le contraste thermique évoluent à l’échelle de l’Europe. En Gironde, le contrôle prévoit une baisse de T850 accompagnée en fin de journée d’une hausse de pression.
+
+00:02:11   Lire la dispersion entre membres
+Les trajectoires relient les minima intérieurs successifs de chaque membre dans une fenêtre fixe. Une rupture ou une permutation des minima reste possible. Le seuil de 985 hPa porte sur le minimum du secteur entier. La CAPE et la pluie sont lues au point de grille girondin. La fréquence brute reflète un scénario de modèle et demande une calibration sur d’autres dates pour devenir une probabilité vérifiée.
+
+00:02:47   00 h · Quel régime succède à la dorsale ?
+Bulletin pédagogique de 00 h de Paris, valable à 02 h. À Saumos, AROME prévoit 22,1 °C, 78 % d’humidité et des rafales à 24,8 km/h. Dans GEFS, 1 membres sur 31 franchissent ou atteignent 500 J/kg de CAPE et 4 sur 31 atteignent 1 mm en trois heures. Le flux d’ouest persiste dans la prévision de surface. Une couche nocturne stable pourrait isoler le feu du vent d’altitude. Comparer le vent de surface au profil vertical. Une inversion s’identifie sur la température mesurée en altitude.
+
+00:03:24   03 h · L’instabilité peut-elle être libérée de nuit ?
+Bulletin pédagogique de 03 h de Paris, valable à 05 h. À Saumos, AROME prévoit 21,6 °C, 81 % d’humidité et des rafales à 27,4 km/h. Dans GEFS, 23 membres sur 31 franchissent ou atteignent 500 J/kg de CAPE et 0 sur 31 atteignent 1 mm en trois heures. L’humidité de surface et la CAPE diagnostiquée dans les 180 premiers hPa ouvrent un scénario de condensation si une ascendance atteint la saturation. Relever la CIN et l’altitude de la couche humide au sondage. Guetter un nuage qui se forme dans le prolongement de la fumée.
+
+00:04:02   06 h · Que peut changer le mélange matinal ?
+Bulletin pédagogique de 06 h de Paris, valable à 08 h. À Saumos, AROME prévoit 22,4 °C, 79 % d’humidité et des rafales à 31,0 km/h. Dans GEFS, 28 membres sur 31 franchissent ou atteignent 500 J/kg de CAPE et 0 sur 26 atteignent 1 mm en trois heures. Après le lever du soleil, le chauffage du sol peut épaissir la couche mélangée et rabattre du vent si le profil en contient davantage en altitude. Suivre la hausse de température, le creusement de la couche mélangée et l’apparition de bouffées de vent en station.
+
+00:04:39   09 h · Où pourrait se former une convergence ?
+Bulletin pédagogique de 09 h de Paris, valable à 11 h. À Saumos, AROME prévoit 25,5 °C, 60 % d’humidité et des rafales à 35,6 km/h. Dans GEFS, 27 membres sur 31 franchissent ou atteignent 500 J/kg de CAPE et 0 sur 31 atteignent 1 mm en trois heures. Un vent d’ouest sur la côte peut pénétrer vers l’intérieur. Une rencontre de flux, si elle existe, peut aider le panache à se soulever. Comparer les directions du Porge, de Saumos et de Mérignac. Chercher une ligne mobile au radar ou dans les cumulus.
+
+00:05:16   12 h · Air sec au sol, nuage possible en altitude ?
+Bulletin pédagogique de 12 h de Paris, valable à 14 h. À Saumos, AROME prévoit 27,5 °C, 37 % d’humidité et des rafales à 34,6 km/h. Dans GEFS, 16 membres sur 31 franchissent ou atteignent 500 J/kg de CAPE et 2 sur 31 atteignent 1 mm en trois heures. Un après-midi plus sec au sol favorise le mélange. L’environnement peut encore soutenir de la convection si une parcelle franchit son inhibition. Comparer point de rosée mesuré et prévu. Vérifier la condensation sur la colonne et rechercher les foyers déportés au sol.
+
+00:05:53   15 h · Qu’est-ce qui pourrait faire basculer le scénario ?
+Bulletin pédagogique de 15 h de Paris, valable à 17 h. À Saumos, AROME prévoit 25,1 °C, 51 % d’humidité et des rafales à 41,8 km/h. Dans GEFS, 12 membres sur 31 franchissent ou atteignent 500 J/kg de CAPE et 0 sur 31 atteignent 1 mm en trois heures. Un vent prévu plus nord-ouest déplace le secteur sous le vent. Si des foyers actifs alimentent une même ascendance, examiner la branche profonde. Suivre les tours successifs. Une colonne continue qui gagne plusieurs étages, puis une électrisation colocalisée, renforcent le diagnostic.
+
+00:06:30   18 h · D’où viendrait une rafale en lisière ?
+Bulletin pédagogique de 18 h de Paris, valable à 20 h. À Saumos, AROME prévoit 22,4 °C, 70 % d’humidité et des rafales à 43,6 km/h. Dans GEFS, 11 membres sur 31 franchissent ou atteignent 500 J/kg de CAPE et 0 sur 30 atteignent 1 mm en trois heures. Une cellule extérieure et une colonne issue du feu peuvent toutes deux produire un courant sortant. Garder les deux origines ouvertes. Remonter le front de rafales jusqu’à sa cellule. Croiser heures radar, direction du vent, refroidissement et réseau de foudre.
+
+00:07:08   21 h · Le retour de l’humidité atteint-il tout le feu ?
+Bulletin pédagogique de 21 h de Paris, valable à 23 h. À Saumos, AROME prévoit 20,6 °C, 78 % d’humidité et des rafales à 33,8 km/h. Dans GEFS, 4 membres sur 31 franchissent ou atteignent 500 J/kg de CAPE et 0 sur 31 atteignent 1 mm en trois heures. Le refroidissement et la hausse de l’humidité peuvent modérer l’activité. Les rafales et les zones restées sèches autorisent encore des reprises. Comparer les cumuls de plusieurs pluviomètres aux contours actifs et aux points chauds. Mesurer de nouveau le vent après l’averse.
+
+00:07:45   Revenir aux observations du 25
+Vérification après les huit bulletins. À 14 h, AROME prévoyait 44 % d’humidité au point de Mérignac. La station mesure 92 % et 1,4 mm dans l’heure. Les centres radar à 10 dBZ atteignent 6,75 km à 18 h 45 et 10,93 km à 19 h 25. La première détection électrique dans le disque étudié depuis 16 h locales date de 19 h 01 min 26 s. Ces observations apportent une information que la fréquence de CAPE seule ne peut donner.
+
+00:08:21   Que transmettre pour les trois prochaines heures ?
+Distinguer ce que le système de prévision estime à l’échelle de sa maille, ce qui dépend du feu et ce qui a été observé. La revue des 31 entrées du catalogue accompagne la frise. Reprendre le bulletin de 15 h, masquer la vérification, puis expliquer quelle nouvelle observation justifierait de passer du pyroCu possible à la convection profonde documentée.

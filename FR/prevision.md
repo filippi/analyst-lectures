@@ -2,6 +2,8 @@
 
 Une nouvelle activité apparaît sur la fiche Tabula Caloris. L’analyste doit répondre à trois questions. Quel vent va arriver sur le secteur ? Où la lisière peut-elle se trouver dans une heure sous ce vent ? Le feu peut-il lui-même modifier assez le vent pour changer cette trajectoire ? Chacune appelle un calcul différent.
 
+[Rejouer les huit bulletins du 25 juillet à Saumos](lire-situation-synoptique.md). Comparer les scénarios GEFS, le vent local AROME et les phénomènes à vérifier avec les instruments.
+
 ## Choisir le modèle et l’échelle
 
 Les distances et les délais ci-dessous sont des **ordres de grandeur pour choisir une vue et une échéance**. La taille du domaine étudié, le pas de maille du calcul et la précision d’une prévision sont trois choses distinctes.

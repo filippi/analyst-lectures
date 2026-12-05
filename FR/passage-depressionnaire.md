@@ -2,6 +2,8 @@
 
 Une dépression approche. Plusieurs feux brûlent dans la région. **Lesquels vont se retrouver à la fois dans l’air sec et dans le vent fort, et pendant combien de temps ?** La trajectoire du minimum de pression situe l’épisode à l’échelle régionale. Pour répondre à l’échelle du feu, il faut suivre les limites des masses d’air au sol.
 
+[Suivre la dépression sur huit cartes prévues](lire-situation-synoptique.md#arrivee) · Rejeu synoptique du 25 juillet à Saumos.
+
 ## Description · Trois objets à placer sur la carte
 
 La **dépression** organise la circulation sur plusieurs centaines de kilomètres. Là où les isobares se resserrent, le vent peut se renforcer. La nuit, une couche stable peut isoler le sol du vent rapide qui souffle au-dessus. Avec le réchauffement diurne, le brassage vertical peut faire parvenir une partie de ce vent et de l’air sec jusqu’aux lisières. [Lindley et al., étude des Grandes Plaines](bibliographie.md#r02)

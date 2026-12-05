@@ -2,6 +2,8 @@
 
 Un feu a progressé plusieurs jours sous un régime chaud et sec. Une perturbation approche par l’ouest. **Qu’est-ce qui atteindra la lisière en premier : le vent qui peut relancer la propagation ou les précipitations qui peuvent la freiner ?** À Yellowstone en 1988, plusieurs jours ont séparé ces deux effets.
 
+[Situer le blocage atlantique avant le feu de Saumos](lire-situation-synoptique.md#blocage) · Une lecture des gradients de Z500 et de leur persistance.
+
 ## Description · Du blocage au premier front humide
 
 Un **blocage atmosphérique** dévie ou ralentit pendant plusieurs jours la progression habituelle des perturbations. On le reconnaît sur une succession de cartes d’altitude : la dorsale, zone où la surface de pression de 500 hPa s’élève, persiste tandis que les perturbations la contournent. Une seule carte anticyclonique laisse la question de sa persistance ouverte. Sous la dorsale, la subsidence et l’ensoleillement peuvent réchauffer l’air, abaisser l’humidité relative et prolonger l’intervalle entre deux pluies. [Étude de la mise en place et de la rupture du blocage russe de 2010](https://doi.org/10.1175/WAF-D-16-0065.1)
