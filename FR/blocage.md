@@ -54,3 +54,5 @@ Le North Fork Fire de 1988 précède l’archive THERRA. Pour le cas russe, on p
 - **Propagation.** Transcription de la colonne *North Fork* du tableau 1b de Rothermel, Hartford et Chase (1994), en hectares ajoutés au périmètre chaque jour. Les heures de cartographie variaient et certaines dates ont été reconstituées. Le rapprochement des trois séries se lit à l’échelle du jour, avec une meilleure robustesse pour les totaux de plusieurs jours. [Tableau publié](https://research.fs.usda.gov/download/treesearch/24640.pdf) · [Valeurs tracées](../assets/yellowstone/north-fork.csv) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/blocage.py) · [Figure fixe](../assets/figures/blocage.png)
 
 [Retour au catalogue des phénomènes](phenomenes.md)
+
+**Radiosondages du rejeu.** [Chatoura](sondage-chatoura.md) · [North Fork (Yellowstone)](sondage-north-fork.md) · [North Fork (retour des précipitations)](sondage-north-fork-pluie.md) · [Chatoura (rupture du blocage)](sondage-chatoura-fin.md).

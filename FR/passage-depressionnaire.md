@@ -48,3 +48,5 @@ Sur un feu déjà actif, le vent peut accélérer la tête dans l’axe où elle
 **THERRA** · [Gambelas, feu de Faro · A5EVgIBizfg](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=A5EVgIBizfg).
 
 [Retour au catalogue des phénomènes](phenomenes.md)
+
+**Radiosondages du rejeu.** [Gambelas (Faro)](sondage-gambelas.md) · [Shamrock](sondage-shamrock.md) · [Howardwick](sondage-howardwick.md) · [Lubbock (station de référence)](sondage-lubbock.md).

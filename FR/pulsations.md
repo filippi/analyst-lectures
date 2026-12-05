@@ -34,4 +34,6 @@ Le 16 août, THERRA retrouve cinq centres de pixels dans un rayon de 3 km autour
 
 À chaque franchissement du trait pointillé, la pointe de la flamme atteint la distance du repère. Compter les contacts, puis comparer leur durée. La courbe représente la portée géométrique de la flamme dessinée. [Figure fixe](../assets/figures/pulsations.png) · [Vidéo MP4](../assets/figures/pulsations.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/convection_feu.py)
 
+**Radiosondages du rejeu.** [Rat Creek](sondage-rat-creek.md).
+
 [Précédent · Appel d’air et convergence au front](appel-air.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Panache sec, ascendance et entraînement d’air ambiant](panache-sec.md)

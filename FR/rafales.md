@@ -34,4 +34,6 @@ Le cluster correspond à deux détections dans le contour *Jakes Branch* à **03
 
 Suivre la couche mélangée qui s’épaissit. Quand elle atteint l’air rapide, une descente turbulente peut donner une pointe de vent au sol. La flèche de surface raccourcit ensuite, même si le brassage persiste. [Figure fixe](../assets/figures/rafales.png) · [Vidéo MP4](../assets/figures/rafales.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/couche_limite.py)
 
+**Radiosondages du rejeu.** [Double Trouble](sondage-double-trouble.md).
+
 [Précédent · Front froid et bascule](front-froid.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Jet de basses couches](jet.md)

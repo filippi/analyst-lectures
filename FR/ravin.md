@@ -36,4 +36,6 @@ Le 5 août à **13 h 49 UTC**, un centre de pixel du cluster se trouve dans le c
 
 Suivre le centre de la lisière sur l’axe du talweg. Comparer les distances entre deux positions successives. La progression dessinée illustre la méthode de lecture et les positions de Freixo restent celles documentées par le retour d’expérience. [Figure fixe](../assets/figures/ravin.png) · [Vidéo MP4](../assets/figures/ravin.mp4) · [Script de l’animation et de la carte](https://github.com/filippi/analyst-lectures/blob/main/animations/relief.py)
 
+**Radiosondages du rejeu.** [Freixo de Espada à Cinta](sondage-freixo.md).
+
 [Précédent · Propagation latérale sous le vent d’une crête](lateral.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Appel d’air et convergence au front](appel-air.md)

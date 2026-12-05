@@ -35,4 +35,6 @@ Sur le flanc nord du feu, Lareau et Clements balaient la base de la colonne au l
 
 Avant la montée de la colonne, A, B et le témoin indiquent le même vent. Mettre la vidéo en pause quand le vent s’inverse en B. A et B alimentent désormais le front tandis que le témoin garde sa direction. Les flèches représentent le vent total dans une situation idéalisée. [Figure fixe](../assets/figures/appel-air.png) · [Vidéo MP4](../assets/figures/appel-air.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/convection_feu.py)
 
+**Radiosondages du rejeu.** [El Portal](sondage-el-portal.md) · [FireFlux I](sondage-fireflux1.md) · [FireFlux II](sondage-fireflux2.md).
+
 [Précédent · Embrasement accéléré en ravin](ravin.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Pulsations et turbulence des flammes](pulsations.md)

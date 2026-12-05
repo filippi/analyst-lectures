@@ -35,4 +35,6 @@ Dans THERRA, la clé source ci-dessous situe le secteur **Kilmore East** du comp
 
 Lire la frise dans l’heure locale du Victoria. Les trois repères viennent de sources différentes. Le dernier indique la fenêtre d’observation satellitaire. L’intervalle écoulé depuis le départ signalé ne donne pas la durée d’une éventuelle combustion couvante. [Figure fixe](../assets/figures/foudre.png) · [Vidéo MP4](../assets/figures/foudre.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/orages.py)
 
+**Radiosondages du rejeu.** [East Tyers–Thompson](sondage-east-tyers.md).
+
 [Précédent · Descendances et écoulement sortant d’une cellule issue du feu](sortie-pyroconvective.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Pluie mouillante et interruption de croissance](pluie-mouillante.md)

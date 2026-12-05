@@ -1,0 +1,1674 @@
+{
+  "07510-202607241115": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 5261.92,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3380.52,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 4.08,
+        "bminus": -223.02,
+        "lclhght": 4188.6,
+        "lfchght": 5569.0,
+        "elhght": 6170.0
+      }
+    },
+    "dcape": 627.37,
+    "gradient03": 6.13,
+    "eau_sol_300": 18.91,
+    "cisaillement": {
+      "1": 4.03,
+      "3": 7.98,
+      "6": 18.73,
+      "8": 17.56
+    },
+    "niveaux": 641,
+    "pression_sommet": 15.8,
+    "ecart_sol": 42.2,
+    "sommet_humidite": 15.8
+  },
+  "07510-202607242315": {
+    "parcelles": {
+      "SB": {
+        "bplus": 1512.52,
+        "bminus": -217.73,
+        "lclhght": 244.13,
+        "lfchght": 2424.0,
+        "elhght": 11177.33
+      },
+      "ML": {
+        "bplus": 42.51,
+        "bminus": -377.37,
+        "lclhght": 1852.47,
+        "lfchght": 8735.87,
+        "elhght": 9555.41
+      },
+      "MU": {
+        "bplus": 1563.39,
+        "bminus": -210.73,
+        "lclhght": 231.23,
+        "lfchght": 2424.0,
+        "elhght": 11087.0
+      }
+    },
+    "dcape": 325.4,
+    "gradient03": 6.07,
+    "eau_sol_300": 34.69,
+    "cisaillement": {
+      "1": 8.89,
+      "3": 1.28,
+      "6": 19.14,
+      "8": 16.18
+    },
+    "niveaux": 658,
+    "pression_sommet": 11.1,
+    "ecart_sol": 1.9,
+    "sommet_humidite": 11.1
+  },
+  "07510-202607251115": {
+    "parcelles": {
+      "SB": {
+        "bplus": null,
+        "bminus": null,
+        "lclhght": 363.29,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": null,
+        "bminus": null,
+        "lclhght": 878.1,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": null,
+        "bminus": null,
+        "lclhght": null,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": null,
+    "gradient03": null,
+    "eau_sol_300": null,
+    "cisaillement": {
+      "1": 2.55,
+      "3": null,
+      "6": null,
+      "8": null
+    },
+    "niveaux": 391,
+    "pression_sommet": 723.7,
+    "ecart_sol": 2.83,
+    "sommet_humidite": 723.7
+  },
+  "07510-202607261115": {
+    "parcelles": {
+      "SB": {
+        "bplus": 8.85,
+        "bminus": -436.51,
+        "lclhght": 1556.24,
+        "lfchght": 1556.24,
+        "elhght": 1871.98
+      },
+      "ML": {
+        "bplus": 3.69,
+        "bminus": -546.45,
+        "lclhght": 1282.84,
+        "lfchght": 1512.04,
+        "elhght": 1871.98
+      },
+      "MU": {
+        "bplus": 19.12,
+        "bminus": -388.29,
+        "lclhght": 1211.28,
+        "lfchght": 1211.28,
+        "elhght": 1871.98
+      }
+    },
+    "dcape": 524.0,
+    "gradient03": 6.9,
+    "eau_sol_300": 27.42,
+    "cisaillement": {
+      "1": 3.34,
+      "3": 7.55,
+      "6": 17.57,
+      "8": 19.21
+    },
+    "niveaux": 640,
+    "pression_sommet": 13.6,
+    "ecart_sol": 12.42,
+    "sommet_humidite": 13.6
+  },
+  "07645-201608101200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2598.73,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2398.16,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2598.73,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 546.36,
+    "gradient03": 7.11,
+    "eau_sol_300": 15.02,
+    "cisaillement": {
+      "1": 1.44,
+      "3": 3.85,
+      "6": 7.1,
+      "8": 15.46
+    },
+    "niveaux": 56,
+    "pression_sommet": 18.9,
+    "ecart_sol": 21.0,
+    "sommet_humidite": 18.9
+  },
+  "07761-200710161200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 14.86,
+        "bminus": -124.58,
+        "lclhght": 1128.8,
+        "lfchght": 1128.8,
+        "elhght": 1677.0
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1553.99,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 14.86,
+        "bminus": -124.58,
+        "lclhght": 1128.8,
+        "lfchght": 1128.8,
+        "elhght": 1677.0
+      }
+    },
+    "dcape": 674.9,
+    "gradient03": 6.78,
+    "eau_sol_300": null,
+    "cisaillement": {
+      "1": 5.59,
+      "3": 3.8,
+      "6": 4.28,
+      "8": 8.45
+    },
+    "niveaux": 50,
+    "pression_sommet": 21.7,
+    "ecart_sol": 9.0,
+    "sommet_humidite": 318.0
+  },
+  "07761-200907081200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1627.98,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1677.26,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1627.98,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 491.43,
+    "gradient03": 7.71,
+    "eau_sol_300": null,
+    "cisaillement": {
+      "1": 8.23,
+      "3": 18.04,
+      "6": 20.97,
+      "8": 16.0
+    },
+    "niveaux": 32,
+    "pression_sommet": 146.0,
+    "ecart_sol": 13.0,
+    "sommet_humidite": 306.0
+  },
+  "08221-200308051200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 463.1,
+        "bminus": -81.61,
+        "lclhght": 3216.92,
+        "lfchght": 3673.3,
+        "elhght": 9474.9
+      },
+      "ML": {
+        "bplus": 46.05,
+        "bminus": -301.14,
+        "lclhght": 2979.6,
+        "lfchght": 8032.51,
+        "elhght": 8804.1
+      },
+      "MU": {
+        "bplus": 463.1,
+        "bminus": -81.61,
+        "lclhght": 3216.92,
+        "lfchght": 3673.3,
+        "elhght": 9474.9
+      }
+    },
+    "dcape": 1418.81,
+    "gradient03": 9.25,
+    "eau_sol_300": 21.12,
+    "cisaillement": {
+      "1": 3.7,
+      "3": 8.81,
+      "6": 5.12,
+      "8": 1.74
+    },
+    "niveaux": 98,
+    "pression_sommet": 16.5,
+    "ecart_sol": 26.0,
+    "sommet_humidite": 16.5
+  },
+  "08536-201706171200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 822.74,
+        "bminus": -364.59,
+        "lclhght": 2654.91,
+        "lfchght": 4046.35,
+        "elhght": 11881.49
+      },
+      "ML": {
+        "bplus": 97.0,
+        "bminus": -438.16,
+        "lclhght": 3315.28,
+        "lfchght": 4823.52,
+        "elhght": 7507.0
+      },
+      "MU": {
+        "bplus": 822.74,
+        "bminus": -364.59,
+        "lclhght": 2654.91,
+        "lfchght": 4046.35,
+        "elhght": 11881.49
+      }
+    },
+    "dcape": 578.25,
+    "gradient03": 7.79,
+    "eau_sol_300": 29.06,
+    "cisaillement": {
+      "1": 1.31,
+      "3": 4.94,
+      "6": 4.43,
+      "8": 5.19
+    },
+    "niveaux": 42,
+    "pression_sommet": 20.0,
+    "ecart_sol": 21.0,
+    "sommet_humidite": 20.0
+  },
+  "08536-202207131200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3031.29,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3378.09,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 40.28,
+        "bminus": -63.98,
+        "lclhght": 4847.88,
+        "lfchght": 7723.48,
+        "elhght": 7810.65
+      }
+    },
+    "dcape": 409.36,
+    "gradient03": 6.79,
+    "eau_sol_300": 26.78,
+    "cisaillement": {
+      "1": 18.97,
+      "3": 18.29,
+      "6": 22.93,
+      "8": 22.99
+    },
+    "niveaux": 381,
+    "pression_sommet": 100.2,
+    "ecart_sol": 23.9,
+    "sommet_humidite": 100.2
+  },
+  "27730-201008061200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 100.7,
+        "bminus": -27.82,
+        "lclhght": 3955.66,
+        "lfchght": 4983.94,
+        "elhght": 7553.53
+      },
+      "ML": {
+        "bplus": 330.46,
+        "bminus": -16.39,
+        "lclhght": 3666.66,
+        "lfchght": 3791.76,
+        "elhght": 9502.0
+      },
+      "MU": {
+        "bplus": 2033.26,
+        "bminus": 0.0,
+        "lclhght": 3351.18,
+        "lfchght": 3351.18,
+        "elhght": 11970.01
+      }
+    },
+    "dcape": 1592.5,
+    "gradient03": 9.95,
+    "eau_sol_300": 26.05,
+    "cisaillement": {
+      "1": 2.63,
+      "3": 1.71,
+      "6": 1.78,
+      "8": 6.45
+    },
+    "niveaux": 82,
+    "pression_sommet": 8.0,
+    "ecart_sol": 32.0,
+    "sommet_humidite": 8.0
+  },
+  "27730-201008181200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 203.17,
+        "bminus": -15.62,
+        "lclhght": 3225.24,
+        "lfchght": 3225.24,
+        "elhght": 7343.91
+      },
+      "ML": {
+        "bplus": 347.1,
+        "bminus": -14.88,
+        "lclhght": 3083.99,
+        "lfchght": 3083.99,
+        "elhght": 9523.21
+      },
+      "MU": {
+        "bplus": 1736.86,
+        "bminus": 0.0,
+        "lclhght": 2920.63,
+        "lfchght": 2920.63,
+        "elhght": 12110.44
+      }
+    },
+    "dcape": 1146.42,
+    "gradient03": 10.41,
+    "eau_sol_300": 26.14,
+    "cisaillement": {
+      "1": 6.3,
+      "3": 10.03,
+      "6": 6.59,
+      "8": 9.23
+    },
+    "niveaux": 68,
+    "pression_sommet": 11.6,
+    "ecart_sol": 26.0,
+    "sommet_humidite": 11.6
+  },
+  "47778-201409101200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 1494.99,
+        "bminus": -5.92,
+        "lclhght": 612.85,
+        "lfchght": 697.0,
+        "elhght": 10884.64
+      },
+      "ML": {
+        "bplus": 1193.23,
+        "bminus": -0.99,
+        "lclhght": 782.29,
+        "lfchght": 876.78,
+        "elhght": 10426.88
+      },
+      "MU": {
+        "bplus": 1494.99,
+        "bminus": -5.92,
+        "lclhght": 612.85,
+        "lfchght": 697.0,
+        "elhght": 10884.64
+      }
+    },
+    "dcape": 526.79,
+    "gradient03": 7.59,
+    "eau_sol_300": 37.24,
+    "cisaillement": {
+      "1": 1.57,
+      "3": 6.85,
+      "6": 19.2,
+      "8": 31.38
+    },
+    "niveaux": 109,
+    "pression_sommet": 13.1,
+    "ecart_sol": 4.8,
+    "sommet_humidite": 251.0
+  },
+  "72240-200602231200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 399.9,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 601.51,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.05,
+        "bminus": null,
+        "lclhght": 1684.24,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 649.32,
+    "gradient03": 3.61,
+    "eau_sol_300": 31.53,
+    "cisaillement": {
+      "1": 3.59,
+      "3": 12.17,
+      "6": 28.58,
+      "8": 36.41
+    },
+    "niveaux": 94,
+    "pression_sommet": 4.9,
+    "ecart_sol": 3.2,
+    "sommet_humidite": 4.9
+  },
+  "72240-201301301200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 339.21,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2610.14,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 530.84,
+        "bminus": -9.79,
+        "lclhght": 1964.72,
+        "lfchght": 3083.09,
+        "elhght": 8279.0
+      }
+    },
+    "dcape": 178.25,
+    "gradient03": 3.29,
+    "eau_sol_300": 21.2,
+    "cisaillement": {
+      "1": 10.85,
+      "3": 29.04,
+      "6": 36.27,
+      "8": 44.82
+    },
+    "niveaux": 140,
+    "pression_sommet": 7.8,
+    "ecart_sol": 2.7,
+    "sommet_humidite": 7.8
+  },
+  "72293-200905080000": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1926.62,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3335.14,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2506.1,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 564.34,
+    "gradient03": 4.34,
+    "eau_sol_300": 9.24,
+    "cisaillement": {
+      "1": 2.28,
+      "3": 5.8,
+      "6": 6.14,
+      "8": 9.21
+    },
+    "niveaux": 69,
+    "pression_sommet": 11.1,
+    "ecart_sol": 15.0,
+    "sommet_humidite": 11.1
+  },
+  "72293-202409101200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 782.83,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2817.54,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 7.69,
+        "bminus": -93.82,
+        "lclhght": 4297.05,
+        "lfchght": 4499.72,
+        "elhght": 4892.64
+      }
+    },
+    "dcape": 127.47,
+    "gradient03": 2.51,
+    "eau_sol_300": 24.7,
+    "cisaillement": {
+      "1": 12.21,
+      "3": 3.49,
+      "6": 9.76,
+      "8": 18.0
+    },
+    "niveaux": 155,
+    "pression_sommet": 7.0,
+    "ecart_sol": 6.0,
+    "sommet_humidite": 7.0
+  },
+  "72363-200601011200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1896.5,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2238.89,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 4920.39,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 80.24,
+    "gradient03": 5.4,
+    "eau_sol_300": 10.59,
+    "cisaillement": {
+      "1": 18.52,
+      "3": 18.18,
+      "6": 24.3,
+      "8": 27.32
+    },
+    "niveaux": 52,
+    "pression_sommet": 98.0,
+    "ecart_sol": 15.0,
+    "sommet_humidite": 98.0
+  },
+  "72489-201407281200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2526.36,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3067.81,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3595.7,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 212.63,
+    "gradient03": 6.85,
+    "eau_sol_300": 17.1,
+    "cisaillement": {
+      "1": 1.28,
+      "3": 8.45,
+      "6": 13.03,
+      "8": 22.12
+    },
+    "niveaux": 122,
+    "pression_sommet": 7.0,
+    "ecart_sol": 20.0,
+    "sommet_humidite": 7.0
+  },
+  "72489-201408021200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2287.55,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3071.08,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 61.15,
+        "bminus": -73.79,
+        "lclhght": 3759.95,
+        "lfchght": 5800.0,
+        "elhght": 7152.0
+      }
+    },
+    "dcape": 209.78,
+    "gradient03": 6.13,
+    "eau_sol_300": 13.8,
+    "cisaillement": {
+      "1": 3.02,
+      "3": 13.7,
+      "6": 15.55,
+      "8": 18.05
+    },
+    "niveaux": 118,
+    "pression_sommet": 7.2,
+    "ecart_sol": 18.0,
+    "sommet_humidite": 7.2
+  },
+  "72489-201811081200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 998.41,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1718.19,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 8834.41,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 60.92,
+    "gradient03": 3.34,
+    "eau_sol_300": 2.98,
+    "cisaillement": {
+      "1": 4.83,
+      "3": 9.54,
+      "6": 15.97,
+      "8": 29.27
+    },
+    "niveaux": 139,
+    "pression_sommet": 5.7,
+    "ecart_sol": 8.0,
+    "sommet_humidite": 5.7
+  },
+  "72489-201811090000": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1977.25,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2838.46,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 8594.23,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 132.67,
+    "gradient03": 5.07,
+    "eau_sol_300": 1.63,
+    "cisaillement": {
+      "1": 3.7,
+      "3": 11.46,
+      "6": 15.2,
+      "8": 21.56
+    },
+    "niveaux": 127,
+    "pression_sommet": 6.5,
+    "ecart_sol": 16.0,
+    "sommet_humidite": 6.5
+  },
+  "72489-201811211200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1141.43,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2536.88,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 4526.82,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 75.62,
+    "gradient03": 3.89,
+    "eau_sol_300": 6.43,
+    "cisaillement": {
+      "1": 16.11,
+      "3": 18.44,
+      "6": 18.16,
+      "8": 17.31
+    },
+    "niveaux": 136,
+    "pression_sommet": 9.1,
+    "ecart_sol": 9.0,
+    "sommet_humidite": 9.1
+  },
+  "72489-202108170000": {
+    "parcelles": {
+      "SB": {
+        "bplus": 365.06,
+        "bminus": 0.0,
+        "lclhght": 4150.74,
+        "lfchght": 4150.74,
+        "elhght": 9454.0
+      },
+      "ML": {
+        "bplus": 195.09,
+        "bminus": -20.63,
+        "lclhght": 3783.58,
+        "lfchght": 4008.41,
+        "elhght": 9212.54
+      },
+      "MU": {
+        "bplus": 375.04,
+        "bminus": 0.0,
+        "lclhght": 3910.13,
+        "lfchght": 3910.13,
+        "elhght": 9454.0
+      }
+    },
+    "dcape": 1938.15,
+    "gradient03": 10.62,
+    "eau_sol_300": 18.16,
+    "cisaillement": {
+      "1": 2.56,
+      "3": 4.45,
+      "6": 5.11,
+      "8": 7.81
+    },
+    "niveaux": 110,
+    "pression_sommet": 7.9,
+    "ecart_sol": 34.0,
+    "sommet_humidite": 7.9
+  },
+  "72493-200308290000": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.04,
+        "bminus": null,
+        "lclhght": 583.36,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1431.67,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 5681.06,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 86.78,
+    "gradient03": 2.85,
+    "eau_sol_300": 19.75,
+    "cisaillement": {
+      "1": 3.13,
+      "3": 1.99,
+      "6": 8.8,
+      "8": 9.77
+    },
+    "niveaux": 58,
+    "pression_sommet": 13.8,
+    "ecart_sol": 4.6,
+    "sommet_humidite": 13.8
+  },
+  "72493-200810071200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.31,
+        "bminus": null,
+        "lclhght": 141.32,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2027.87,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 4426.14,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 230.71,
+    "gradient03": 2.58,
+    "eau_sol_300": 8.96,
+    "cisaillement": {
+      "1": 5.01,
+      "3": 5.96,
+      "6": 9.0,
+      "8": 6.24
+    },
+    "niveaux": 73,
+    "pression_sommet": 9.9,
+    "ecart_sol": 1.1,
+    "sommet_humidite": 9.9
+  },
+  "72493-201507301200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.38,
+        "bminus": null,
+        "lclhght": 202.9,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2117.62,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 2.81,
+        "bminus": -176.67,
+        "lclhght": 4227.87,
+        "lfchght": 6479.87,
+        "elhght": 6787.43
+      }
+    },
+    "dcape": 2.25,
+    "gradient03": 1.31,
+    "eau_sol_300": 27.78,
+    "cisaillement": {
+      "1": 8.14,
+      "3": 11.73,
+      "6": 10.31,
+      "8": 9.04
+    },
+    "niveaux": 149,
+    "pression_sommet": 7.6,
+    "ecart_sol": 1.6,
+    "sommet_humidite": 7.6
+  },
+  "72501-200206021200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 284.67,
+        "bminus": -203.71,
+        "lclhght": 768.89,
+        "lfchght": 2601.0,
+        "elhght": 5181.0
+      },
+      "ML": {
+        "bplus": 48.66,
+        "bminus": -260.63,
+        "lclhght": 2051.33,
+        "lfchght": 3617.0,
+        "elhght": 5007.0
+      },
+      "MU": {
+        "bplus": 284.67,
+        "bminus": -203.71,
+        "lclhght": 768.89,
+        "lfchght": 2601.0,
+        "elhght": 5181.0
+      }
+    },
+    "dcape": 802.12,
+    "gradient03": 6.92,
+    "eau_sol_300": 23.07,
+    "cisaillement": {
+      "1": 14.88,
+      "3": 18.38,
+      "6": 40.29,
+      "8": 42.73
+    },
+    "niveaux": 77,
+    "pression_sommet": 10.5,
+    "ecart_sol": 6.0,
+    "sommet_humidite": 10.5
+  },
+  "72572-201911071200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 604.86,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2020.4,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3775.99,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 65.0,
+    "gradient03": 2.95,
+    "eau_sol_300": 5.81,
+    "cisaillement": {
+      "1": 1.63,
+      "3": 7.32,
+      "6": 7.35,
+      "8": 8.91
+    },
+    "niveaux": 100,
+    "pression_sommet": 7.7,
+    "ecart_sol": 4.7,
+    "sommet_humidite": 7.7
+  },
+  "72576-198809071200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3955.96,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3283.56,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 94.93,
+        "bminus": -333.34,
+        "lclhght": 2775.48,
+        "lfchght": 5268.72,
+        "elhght": 8973.0
+      }
+    },
+    "dcape": 1215.86,
+    "gradient03": 8.19,
+    "eau_sol_300": 12.52,
+    "cisaillement": {
+      "1": 17.84,
+      "3": 10.0,
+      "6": 12.75,
+      "8": 21.51
+    },
+    "niveaux": 56,
+    "pression_sommet": 10.5,
+    "ecart_sol": 32.0,
+    "sommet_humidite": 291.0
+  },
+  "72576-198809111200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 460.41,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 970.48,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 4593.02,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 78.53,
+    "gradient03": 5.8,
+    "eau_sol_300": null,
+    "cisaillement": {
+      "1": 3.23,
+      "3": 25.96,
+      "6": 29.66,
+      "8": 39.05
+    },
+    "niveaux": 44,
+    "pression_sommet": 20.0,
+    "ecart_sol": 3.7,
+    "sommet_humidite": 400.0
+  },
+  "72597-201508191200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1426.66,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2551.7,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 4059.03,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 1182.99,
+    "gradient03": 2.85,
+    "eau_sol_300": 15.2,
+    "cisaillement": {
+      "1": 0.99,
+      "3": 2.45,
+      "6": 2.52,
+      "8": 13.12
+    },
+    "niveaux": 144,
+    "pression_sommet": 9.6,
+    "ecart_sol": 11.0,
+    "sommet_humidite": 9.6
+  },
+  "72597-201807270000": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 4767.57,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 4593.06,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 11.05,
+        "bminus": -213.15,
+        "lclhght": 3867.33,
+        "lfchght": 8739.0,
+        "elhght": 9393.32
+      }
+    },
+    "dcape": 1505.66,
+    "gradient03": 9.65,
+    "eau_sol_300": 13.65,
+    "cisaillement": {
+      "1": 1.78,
+      "3": 7.53,
+      "6": 14.92,
+      "8": 20.55
+    },
+    "niveaux": 130,
+    "pression_sommet": 7.7,
+    "ecart_sol": 39.0,
+    "sommet_humidite": 7.7
+  },
+  "72637-198005051200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1162.59,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2746.91,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3423.74,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 120.14,
+    "gradient03": 5.08,
+    "eau_sol_300": null,
+    "cisaillement": {
+      "1": 12.91,
+      "3": 12.86,
+      "6": 10.78,
+      "8": 11.75
+    },
+    "niveaux": 55,
+    "pression_sommet": 19.5,
+    "ecart_sol": 9.0,
+    "sommet_humidite": 337.0
+  },
+  "72681-201608291200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2174.46,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3253.65,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 4302.52,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 1586.38,
+    "gradient03": 5.74,
+    "eau_sol_300": 15.32,
+    "cisaillement": {
+      "1": 2.59,
+      "3": 8.51,
+      "6": 11.9,
+      "8": 16.01
+    },
+    "niveaux": 134,
+    "pression_sommet": 5.4,
+    "ecart_sol": 17.0,
+    "sommet_humidite": 5.4
+  },
+  "72776-200708161200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1556.14,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2869.34,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 4982.77,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 143.69,
+    "gradient03": 3.86,
+    "eau_sol_300": 13.71,
+    "cisaillement": {
+      "1": 2.11,
+      "3": 11.0,
+      "6": 19.7,
+      "8": 30.01
+    },
+    "niveaux": 73,
+    "pression_sommet": 9.7,
+    "ecart_sol": 12.0,
+    "sommet_humidite": 9.7
+  },
+  "74626-201306301200": {
+    "parcelles": {
+      "SB": {
+        "bplus": 244.56,
+        "bminus": -1090.41,
+        "lclhght": 2318.46,
+        "lfchght": 5566.0,
+        "elhght": 11198.0
+      },
+      "ML": {
+        "bplus": 177.63,
+        "bminus": -575.75,
+        "lclhght": 3615.57,
+        "lfchght": 5644.15,
+        "elhght": 10284.0
+      },
+      "MU": {
+        "bplus": 249.52,
+        "bminus": -417.06,
+        "lclhght": 3848.46,
+        "lfchght": 5566.0,
+        "elhght": 11198.0
+      }
+    },
+    "dcape": 1879.03,
+    "gradient03": 5.9,
+    "eau_sol_300": 30.61,
+    "cisaillement": {
+      "1": 3.72,
+      "3": 3.06,
+      "6": 11.79,
+      "8": 7.77
+    },
+    "niveaux": 60,
+    "pression_sommet": 94.8,
+    "ecart_sol": 18.0,
+    "sommet_humidite": 94.8
+  },
+  "91285-202308090000": {
+    "parcelles": {
+      "SB": {
+        "bplus": 33.95,
+        "bminus": -399.32,
+        "lclhght": 1139.72,
+        "lfchght": 1235.85,
+        "elhght": 2625.99
+      },
+      "ML": {
+        "bplus": 24.05,
+        "bminus": -430.94,
+        "lclhght": 1126.43,
+        "lfchght": 1313.0,
+        "elhght": 2625.99
+      },
+      "MU": {
+        "bplus": 53.65,
+        "bminus": -353.09,
+        "lclhght": 938.21,
+        "lfchght": 1091.53,
+        "elhght": 2615.0
+      }
+    },
+    "dcape": 840.32,
+    "gradient03": 6.03,
+    "eau_sol_300": 34.64,
+    "cisaillement": {
+      "1": 8.68,
+      "3": 11.81,
+      "6": 11.29,
+      "8": 13.72
+    },
+    "niveaux": 155,
+    "pression_sommet": 5.2,
+    "ecart_sol": 9.0,
+    "sommet_humidite": 5.2
+  },
+  "94578-202310250000": {
+    "parcelles": {
+      "SB": {
+        "bplus": 510.15,
+        "bminus": -252.09,
+        "lclhght": 1011.92,
+        "lfchght": 3172.0,
+        "elhght": 10554.65
+      },
+      "ML": {
+        "bplus": 236.66,
+        "bminus": -301.11,
+        "lclhght": 898.42,
+        "lfchght": 6805.0,
+        "elhght": 10554.65
+      },
+      "MU": {
+        "bplus": 586.09,
+        "bminus": -245.78,
+        "lclhght": 670.68,
+        "lfchght": 3172.0,
+        "elhght": 10554.65
+      }
+    },
+    "dcape": 1348.92,
+    "gradient03": 6.42,
+    "eau_sol_300": 29.81,
+    "cisaillement": {
+      "1": 4.07,
+      "3": 7.73,
+      "6": 13.11,
+      "8": 13.76
+    },
+    "niveaux": 87,
+    "pression_sommet": 23.7,
+    "ecart_sol": 8.0,
+    "sommet_humidite": 23.7
+  },
+  "94610-201601060000": {
+    "parcelles": {
+      "SB": {
+        "bplus": 417.92,
+        "bminus": -408.12,
+        "lclhght": 619.24,
+        "lfchght": 4902.0,
+        "elhght": 11235.0
+      },
+      "ML": {
+        "bplus": 57.44,
+        "bminus": -575.32,
+        "lclhght": 1006.71,
+        "lfchght": 7500.0,
+        "elhght": 10069.14
+      },
+      "MU": {
+        "bplus": 517.04,
+        "bminus": -167.03,
+        "lclhght": 2330.44,
+        "lfchght": 4902.0,
+        "elhght": 11373.86
+      }
+    },
+    "dcape": 1254.87,
+    "gradient03": 5.45,
+    "eau_sol_300": 26.1,
+    "cisaillement": {
+      "1": 6.2,
+      "3": 6.22,
+      "6": 4.22,
+      "8": 8.75
+    },
+    "niveaux": 140,
+    "pression_sommet": 9.0,
+    "ecart_sol": 4.9,
+    "sommet_humidite": 9.0
+  },
+  "94610-201601070000": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2173.9,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 2635.59,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3496.75,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 1800.52,
+    "gradient03": 6.14,
+    "eau_sol_300": 19.25,
+    "cisaillement": {
+      "1": 10.46,
+      "3": 10.33,
+      "6": 8.61,
+      "8": 12.93
+    },
+    "niveaux": 133,
+    "pression_sommet": 11.2,
+    "ecart_sol": 17.0,
+    "sommet_humidite": 11.2
+  },
+  "94672-200712080000": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1628.59,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 1666.78,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 4646.16,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 371.81,
+    "gradient03": 5.56,
+    "eau_sol_300": 15.99,
+    "cisaillement": {
+      "1": 8.59,
+      "3": 14.09,
+      "6": 23.35,
+      "8": 27.87
+    },
+    "niveaux": 93,
+    "pression_sommet": 18.4,
+    "ecart_sol": 13.0,
+    "sommet_humidite": 18.4
+  },
+  "94776-200611220000": {
+    "parcelles": {
+      "SB": {
+        "bplus": 147.81,
+        "bminus": -495.9,
+        "lclhght": 2896.92,
+        "lfchght": 4440.14,
+        "elhght": 7131.0
+      },
+      "ML": {
+        "bplus": 65.49,
+        "bminus": -409.07,
+        "lclhght": 3426.2,
+        "lfchght": 4747.0,
+        "elhght": 6804.15
+      },
+      "MU": {
+        "bplus": 152.9,
+        "bminus": -541.22,
+        "lclhght": 2750.1,
+        "lfchght": 4440.14,
+        "elhght": 7131.0
+      }
+    },
+    "dcape": 1429.17,
+    "gradient03": 7.84,
+    "eau_sol_300": 20.47,
+    "cisaillement": {
+      "1": 8.76,
+      "3": 2.49,
+      "6": 4.17,
+      "8": 7.52
+    },
+    "niveaux": 88,
+    "pression_sommet": 16.4,
+    "ecart_sol": 23.0,
+    "sommet_humidite": 16.4
+  },
+  "94866-200902070000": {
+    "parcelles": {
+      "SB": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3753.29,
+        "lfchght": null,
+        "elhght": null
+      },
+      "ML": {
+        "bplus": 0.0,
+        "bminus": null,
+        "lclhght": 3957.63,
+        "lfchght": null,
+        "elhght": null
+      },
+      "MU": {
+        "bplus": 0.21,
+        "bminus": null,
+        "lclhght": 4523.87,
+        "lfchght": null,
+        "elhght": null
+      }
+    },
+    "dcape": 647.52,
+    "gradient03": 8.05,
+    "eau_sol_300": 24.26,
+    "cisaillement": {
+      "1": 15.1,
+      "3": 14.91,
+      "6": 25.09,
+      "8": 18.68
+    },
+    "niveaux": 80,
+    "pression_sommet": 18.1,
+    "ecart_sol": 30.0,
+    "sommet_humidite": 18.1
+  }
+}

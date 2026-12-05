@@ -47,10 +47,28 @@ python animations/relief.py
 python animations/lahaina.py
 python animations/convection_feu.py
 python animations/orages.py
+python animations/rotation.py
 python scripts/build.py
 ```
 
 Le rendu produit une vidéo H.264 et extrait l’image fixe de sa dernière séquence. Les fichiers fournis permettent aussi de travailler sur le texte avec Python et Pandoc seuls.
+
+## Reproduire les radiosondages du cours français
+
+Les [profils archivés](assets/sondages/inventaire.json) permettent le calcul hors ligne. Utiliser un environnement Python 3.10 distinct du rendu Manim. Depuis la racine du dépôt :
+
+```sh
+python3.10 -m venv /tmp/analyst-sharppy
+. /tmp/analyst-sharppy/bin/activate
+python -m pip install numpy==1.23.5 matplotlib==3.7.5
+python -m pip install --no-deps SHARPpy==1.4.0a5
+python animations/sondages.py
+python scripts/build.py
+```
+
+Pour refaire la collecte depuis les serveurs d’origine, lancer `python scripts/collecte_sondages.py --cache /tmp/analyst-archives`. L’option `--mf` accepte un répertoire contenant les JSON publics de Météo-France déjà téléchargés. Le fichier `assets/sondages/cas.csv` fixe les lieux, les repères UTC et les fiches concernées.
+
+La montée partielle de Saumos du 25 juillet est également prolongée par la télémétrie publique du même ballon. Pour réextraire les tranches de pression, utiliser `python scripts/telemetrie_saumos.py 310-2-01868.json.gz` sur [l’archive SondeHub](https://history.sondehub.org/serial/310-2-01868.json.gz).
 
 ## Publier
 

@@ -32,4 +32,6 @@ Kaplan et ses collègues confrontent les échos radar et la progression reconsti
 
 Mettre la vidéo en pause au bas de la virga. Le rideau s’interrompt en altitude. La flèche descendante suit l’air refroidi jusque près du sol, où apparaissent les vents divergents. [Figure fixe](../assets/figures/virga.png) · [Vidéo MP4](../assets/figures/virga.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/orages.py)
 
+**Radiosondages du rejeu.** [Yarnell Hill](sondage-yarnell.md).
+
 [Précédent · Regroupement de colonnes](fusion-colonnes.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Rafale descendante humide](microburst-humide.md)

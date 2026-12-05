@@ -78,6 +78,7 @@ Kochanski et al. étudient six complexes en août 2015. Le tableau compte, pour 
 
 | Feu | Résultat de la recherche |
 |---|---|
+| Mack Lake, Michigan · 5 mai 1980 | Feu antérieur à la couverture THERRA, qui débute en novembre 2000. [Rouleaux horizontaux observés](rouleaux-feu.md) |
 | North Fork Fire, Yellowstone · sept. 1988 | L’archive THERRA v1 commence en novembre 2000. Le rejeu utilise les périmètres journaliers du North Fork Fire. [Rejeu et données du feu](blocage.md) |
 | Hall’s Valley, Californie · 7 oct. 2008 | Aucun centre de pixel les 7 et 8 octobre UTC dans un rayon de 6 km autour de 37,34° N, 121,71° O. Le tourbillon sur ce petit brûlage a été documenté au sol. [Seto et Clements](bibliographie.md#r11) |
 | FireFlux I et II, Texas · 23 févr. 2006 et 30 janv. 2013 | Aucun centre de pixel dans un rayon de 2 km autour de 29,388° N, 95,042° O, le jour de chaque brûlage et le lendemain UTC. [FireFlux I](bibliographie.md#r16) · [FireFlux II](bibliographie.md#r15) |
@@ -85,3 +86,5 @@ Kochanski et al. étudient six complexes en août 2015. Le tableau compte, pour 
 | Favone, Corse · 8 juil. 2009 | Même recherche autour de 41,77° N, 9,40° E, avec le même résultat. [Cas simulé](bibliographie.md#r37) |
 
 Un petit feu peut brûler entre deux passages ou sous couvert nuageux. Ces recherches sans correspondance décrivent l’échantillonnage du secteur. Pour les études de fréquence portant sur une région entière, la référence reste la publication et son échantillon de feux. [Bibliographie du cours](bibliographie.md)
+
+[Radiosondages des cas étudiés](radiosondages.md)

@@ -48,4 +48,6 @@ Les équipes rapportent une pluie de brandons à Waroona vers **21 h le 6 janvie
 
 Garder les yeux sur le triangle qui situe la lisière. Identifier les instants où elle se trouve sous la couche mince et rapide, puis sous la couche épaissie. [Image fixe](../assets/figures/ressaut.png) · [Vidéo MP4](../assets/figures/ressaut.mp4) · [Animation Python](https://github.com/filippi/analyst-lectures/blob/main/animations/relief.py)
 
+**Radiosondages du rejeu.** [Waroona (Yarloop)](sondage-waroona-7.md) · [Lahaina](sondage-lahaina.md).
+
 [Précédent · Vent descendant, foehn et onde de montagne](foehn.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Propagation latérale sous le vent d’une crête](lateral.md)

@@ -34,4 +34,6 @@ Les deux passages thermiques documentent le secteur ouest du complexe. Le premie
 
 Regarder la coupe perpendiculairement au vent moyen. Suivre une flèche pendant une rotation complète, puis comparer le mouvement de l’air entre deux rouleaux adjacents. Une même circulation donne des bandes d’ascendance et de descendance. [Figure fixe](../assets/figures/rouleaux.png) · [Vidéo MP4](../assets/figures/rouleaux.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/couche_limite.py)
 
+**Radiosondages du rejeu.** [Kilmore East](sondage-kilmore.md).
+
 [Précédent · Jet de basses couches](jet.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Inversions et dessèchement nocturne](inversion.md)

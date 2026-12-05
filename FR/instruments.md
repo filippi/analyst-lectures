@@ -59,6 +59,10 @@ Pour examiner une **convergence ou une rotation**, lire la différence de vitess
 
 **THERRA** · [Pedrógão Grande · A5BFmoBZRTI](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=A5BFmoBZRTI).
 
+## SHARPpy · lire une ascension observée
+
+Le ballon mesure le profil vertical. **SHARPpy** en dérive le diagramme thermodynamique, l’hodographe, les énergies CAPE, CIN et DCAPE, les niveaux de condensation et de convection libre et les cisaillements. Commencer par vérifier où et quand le ballon est parti, puis examiner les couches manquantes et comparer les parcelles de surface et de couche mélangée. À Pedrógão Grande, le sondage de Lisbonne fournit le contexte de la convection avant le passage des rafales observées au feu. [Profils et méthode](radiosondages.md) · [Exercice de Lisbonne](sondage-pedrogao.md) · [Blumberg et al., 2017](https://doi.org/10.1175/BAMS-D-15-00309.1)
+
 <a id="modèles-et-simulations"></a>
 
 Une fois l’activité repérée, les observations initialisent et vérifient les scénarios. Le choix de l’outil dépend alors du phénomène, de la taille du secteur et du délai de décision. [Choisir un outil de prévision](prevision.md)

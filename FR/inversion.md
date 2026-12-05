@@ -32,4 +32,6 @@ Dater la perte de récupération de l’humidité sur le versant, puis le premie
 
 Partir du sol et remonter le profil pointillé de fin de nuit. Jusqu’où la température augmente-t-elle avec l’altitude ? Suivre ensuite le réchauffement des basses couches sur le profil ocre et repérer le moment où l’inversion disparaît. Les températures sont illustratives. [Figure fixe](../assets/figures/inversion.png) · [Vidéo MP4](../assets/figures/inversion.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/couche_limite.py)
 
+**Radiosondages du rejeu.** [Devil Fire](sondage-devil.md).
+
 [Précédent · Thermiques et rouleaux](thermiques.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Brises et convergences](brises.md)

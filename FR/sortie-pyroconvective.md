@@ -34,4 +34,6 @@ Dès que l’étalement est documenté, examiner où il renforce, annule ou inve
 
 Dans la coupe de gauche, la flèche s’interrompt au-dessus du terrain. Dans celle de droite, elle atteint la surface et l’air s’étale. Seule la seconde évolution appelle la recherche d’un passage de rafale au sol. [Figure fixe](../assets/figures/sortie-pyroconvective.png) · [Vidéo MP4](../assets/figures/sortie-pyroconvective.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/orages.py)
 
+**Radiosondages du rejeu.** [Waroona](sondage-waroona.md) · [Langdon Mountain](sondage-langdon.md).
+
 [Précédent · Courant de densité, front de rafales et système orageux extérieur](front-rafales.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Foudre d’orage et foudre produite par le feu](foudre.md)

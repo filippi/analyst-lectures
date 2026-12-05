@@ -34,4 +34,6 @@ Le feu débute près de Pulga dans le canyon de la Feather River, qui canalise l
 
 Suivre une flèche depuis l’entrée jusqu’à la sortie. À quel emplacement une station donnerait-elle la meilleure direction pour une lisière engagée dans le coude ? Le schéma illustre le guidage du flux. Les observations de Jarbo Gap sont celles citées dans le rejeu. [Image fixe](../assets/figures/col.png) · [Vidéo MP4](../assets/figures/col.mp4) · [Animation Python](https://github.com/filippi/analyst-lectures/blob/main/animations/relief.py)
 
+**Radiosondages du rejeu.** [Camp Fire (Concow et Paradise)](sondage-camp.md).
+
 [Précédent · Brises et convergences](brises.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Vent descendant, foehn et onde de montagne](foehn.md)

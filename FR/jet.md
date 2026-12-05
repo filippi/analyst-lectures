@@ -32,4 +32,6 @@ Sur le flanc sud, les profils lidar acquis toutes les cinq minutes entre **19 h 
 
 Repérer le nez du jet sur la courbe bleue et vérifier la pente du profil de part et d’autre. La vitesse près du sol reste ici presque constante alors que le maximum en altitude apparaît puis disparaît. Les valeurs sont illustratives. [Figure fixe](../assets/figures/jet.png) · [Vidéo MP4](../assets/figures/jet.mp4) · [Script Python](https://github.com/filippi/analyst-lectures/blob/main/animations/couche_limite.py)
 
+**Radiosondages du rejeu.** [Camp Fire (Concow et Paradise)](sondage-camp.md) · [Camp Fire (jet du soir)](sondage-camp-jet.md).
+
 [Précédent · Rafales et mélange vertical](rafales.md) · [Catalogue des phénomènes](phenomenes.md) · [Suivant · Thermiques et rouleaux](thermiques.md)

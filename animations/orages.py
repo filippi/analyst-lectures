@@ -227,9 +227,9 @@ SCENES = [
 ]
 
 
-def render():
+def render(scenes=SCENES):
     OUT.mkdir(exist_ok=True, parents=True)
-    for name, title, caption, scene in SCENES:
+    for name, title, caption, scene in scenes:
         fig, ax = plt.subplots(figsize=(9, 4.7))
         fig.subplots_adjust(left=0.055, right=0.95, top=0.76, bottom=0.15)
         fig.text(0.055, 0.90, title, color=INK, fontsize=18, weight="bold")

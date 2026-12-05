@@ -1,0 +1,53 @@
+id;lieu;lat;lon;repere_utc;sequence;fiches
+gambelas;Gambelas (Faro);37.05;-7.99;2022-07-13T15:00;advection sèche, après-midi;passage-depressionnaire
+shamrock;Shamrock;35.22;-100.25;2006-01-01T20:00;secteur sec, après-midi au Texas;passage-depressionnaire
+howardwick;Howardwick;35.04;-100.91;2006-01-01T20:00;secteur sec, après-midi au Texas;passage-depressionnaire
+chatoura;Chatoura;55.55;39.54;2010-08-06T12:00;activité des deux secteurs pendant le blocage;blocage
+rognac;Rognac;43.49;5.25;2016-08-10T15:00;mistral et sautes de feu;revue
+kilmore;Kilmore East;-37.32;145.04;2009-02-07T06:00;propagation et foyers secondaires avant la bascule;front-froid thermiques sautes-multiples
+double-trouble;Double Trouble;39.9165;-74.2180;2002-06-02T17:25;vent signalé au sol;rafales
+devil;Devil Fire;37.4922;-121.5725;2003-08-29T08:00;dessèchement nocturne;inversion
+destrees;D’Estrées Bay;-35.99;137.65;2007-12-08T05:00;convergence de brises;brises
+camp;Camp Fire (Concow et Paradise);39.79;-121.53;2018-11-08T16:30;progression matinale et brandons;jet col brandons
+camp-pluie;Camp Fire (retour de la pluie);39.76;-121.62;2018-11-21T18:00;transition pluvieuse;pluie-mouillante
+airport;Airport Fire;33.71;-117.53;2024-09-10T18:30;extension latérale filmée;lateral
+waroona;Waroona;-32.84;116.00;2016-01-06T10:54;rafale à Wagerup;sortie-pyroconvective
+waroona-7;Waroona (Yarloop);-32.95;115.91;2016-01-07T11:30;pluie de brandons à Yarloop;ressaut
+jesusita;Jesusita;34.47;-119.73;2009-05-08T03:00;vent descendant en soirée;foehn
+lahaina;Lahaina;20.88;-156.67;2023-08-09T01:50;après-midi local du 8 août;ressaut
+freixo;Freixo de Espada à Cinta;41.11;-6.79;2003-08-05T15:00;feu en ravin;ravin
+saumos-24;Saumos (24 juillet);44.92;-0.99;2026-07-24T16:00;panache et recherche de condensation;panache-pyrocu
+saumos-25;Saumos (25 juillet);44.92;-0.99;2026-07-25T17:00;séquence convective du soir;panache-pyrocu
+saumos-26;Saumos (26 juillet);44.92;-0.99;2026-07-26T16:00;environnement de la colonne;panache-pyrocu
+yarnell;Yarnell Hill;34.23;-112.76;2013-06-30T23:40;réorientation du front;virga
+tara;Tara;-27.16;150.50;2023-10-25T10:00;arrivée des orages;microburst-humide
+rat-creek;Rat Creek;45.6791;-113.7489;2007-08-16T21:00;environnement du feu de cimes;pulsations
+el-portal;El Portal;37.72;-119.77;2014-07-28T22:55;balayages du panache;appel-air panache-sec
+bald;Bald Fire;40.90;-121.37;2014-08-02T22:00;épisode de condensation;pyrocumulus panache-pyrocu
+rocky;Rocky Fire;38.89;-122.48;2015-07-30T22:00;épisode de condensation;pyrocumulus panache-pyrocu
+pioneer;Pioneer Fire;44.05;-115.73;2016-08-29T23:00;mesures aéroportées;pyrocb
+grose;Grose Valley;-33.60;150.35;2006-11-22T05:00;combustion étendue et pyroconvection;fusion-colonnes
+langdon;Langdon Mountain;38.45;-112.12;2019-11-07T21:00;panache du brûlage dirigé;fusion-colonnes sortie-pyroconvective
+pedrogao;Escalos Fundeiros et Regadas;39.98;-8.19;2017-06-17T18:32;jonction des deux fronts;front-rafales jonction-fronts
+carr;Carr Fire;40.60;-122.48;2018-07-27T02:36;vortex du 26 juillet au soir local;vortex-feu
+dixie;Dixie Fire;40.15;-120.95;2021-08-17T00:00;vortex du 16 août local;vortex-feu
+east-tyers;East Tyers–Thompson;-37.92;146.42;2009-02-07T07:00;départ attribué à la foudre;foudre
+osaka;Osaka (référence météorologique);34.78;135.44;2014-09-10T14:10;noyau précipitant, sans incendie;microburst-humide
+river;River Complex;40.92;-123.37;2015-08-19T21:00;ombrage, journée témoin dans la période d’étude;ombrage-fumees
+south;South Complex;40.68;-123.43;2015-08-19T21:00;ombrage, journée témoin;ombrage-fumees
+route;Route Complex;40.59;-123.54;2015-08-19T21:00;ombrage, journée témoin;ombrage-fumees
+fork;Fork Complex;40.48;-123.10;2015-08-19T21:00;ombrage, journée témoin;ombrage-fumees
+mad-river;Mad River Complex;40.34;-123.47;2015-08-19T21:00;ombrage, journée témoin;ombrage-fumees
+gasquet;Gasquet Complex;41.72;-123.79;2015-08-19T21:00;ombrage, journée témoin;ombrage-fumees
+north-fork;North Fork (Yellowstone);44.46;-110.83;1988-09-07T21:00;vent sec lors de la rupture de la dorsale;blocage
+north-fork-pluie;North Fork (retour des précipitations);44.97;-110.70;1988-09-11T15:00;pluie et neige dans le parc;blocage
+halls;Hall’s Valley;37.34;-121.71;2008-10-07T19:44;passage de la brise;brises
+fireflux1;FireFlux I;29.388;-95.042;2006-02-23T18:00;brûlage expérimental au Texas;appel-air
+fireflux2;FireFlux II;29.388;-95.042;2013-01-30T18:00;brûlage expérimental au Texas;appel-air
+vazzio;Vazzio;41.94;8.79;2007-10-16T12:00;cas corse de couplage feu–atmosphère;prevision
+favone;Favone;41.77;9.40;2009-07-08T12:00;cas corse de couplage feu–atmosphère;prevision
+mack;Mack Lake;44.65;-84.40;1980-05-05T18:00;rouleaux filmés au Michigan;rouleaux-feu
+lubbock;Lubbock (station de référence);33.66;-101.82;2006-01-01T18:00;mesure de vent et d’humidité à l’aéroport;passage-depressionnaire
+chatoura-fin;Chatoura (rupture du blocage);55.55;39.54;2010-08-18T18:00;transition à l’échelle régionale;blocage
+camp-jet;Camp Fire (jet du soir);39.79;-121.53;2018-11-09T03:40;jet observé par lidar dans la soirée du 8 novembre;jet
+saumos-25-nuit;Saumos (nuit précédant le 25 juillet);44.92;-0.99;2026-07-25T01:00;profil profond nocturne avant la séquence du 25;panache-pyrocu

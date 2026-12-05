@@ -89,3 +89,5 @@ Ces expressions ciblent en priorité les liaisons encore peu documentées entre 
 | Convection et descendance | `(wildfire OR bushfire OR pyroCb) AND ("dry plume" OR "plume collapse" OR virga OR downburst OR "cold pool" OR "gust front") AND (surface OR outflow) AND (spread OR behaviour OR behavior)` |
 | Sautes, rotation et propagation latérale | `(wildfire OR bushfire) AND ("firebrand lofting" OR "mass spotting" OR "vorticity-driven lateral spread" OR "junction fire" OR "horizontal roll vortices") AND (observation OR reconstruction OR experiment)` |
 | Littérature francophone et cas européens | `("feu de forêt" OR "incendie de végétation") AND ("ressaut hydraulique" OR "vent sous le vent" OR "vent de vallée" OR "courant de densité" OR pyroconvection OR brandons OR "sautes de feu")` |
+
+**Radiosondages du rejeu.** [Rognac](sondage-rognac.md).
