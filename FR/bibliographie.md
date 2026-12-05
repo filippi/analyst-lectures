@@ -1,6 +1,6 @@
 # Bibliographie annotée
 
-Les 60 notices sont regroupées par sujet. Chaque annotation précise le type de travail et sa contribution au cours. Le lien conduit à la publication ou à sa notice institutionnelle. Les noms de tous les auteurs figurent dans le [fichier BibTeX](../references.bib). [Catalogue](phenomenes.md) · [Revue scientifique](revue.md)
+Les 66 notices sont regroupées par sujet. Chaque annotation précise le type de travail et sa contribution au cours. Le lien conduit à la publication ou à sa notice institutionnelle. Les noms de tous les auteurs figurent dans le [fichier BibTeX](../references.bib). [Catalogue](phenomenes.md) · [Revue scientifique](revue.md)
 
 ## Synthèses et classifications
 
@@ -374,3 +374,28 @@ Simulation couplée · Meso-NH et ForeFire. Décrit un outil de calcul des rétr
 *La Météorologie, (134), 38.*  
 Article en français · Corse et Portugal. Présente le couplage feu–atmosphère sur les cas de la tempête Eleanor et de Pedrógão Grande. [Publication](https://doi.org/10.37053/lameteorologie-2026-0055)
 
+## Études de cas du relief
+
+<a id="r61"></a>
+
+**R61 · Mass et Ovens (2021).** The Synoptic and Mesoscale Evolution Accompanying the 2018 Camp Fire of Northern California. *Bulletin of the American Meteorological Society*. Couloir de la Feather River, observations de Jarbo Gap et vents sur les versants pendant le Camp Fire. [Publication](https://doi.org/10.1175/bams-d-20-0124.1)
+
+<a id="r62"></a>
+
+**R62 · Duine et al. (2019).** Simulating Sundowner Winds in Coastal Santa Barbara: Model Validation and Sensitivity. *Atmosphere*. Confronte les simulations de Sundowner aux mesures de stations pendant le Jesusita Fire. [Publication](https://doi.org/10.3390/atmos10030155)
+
+<a id="r63"></a>
+
+**R63 · Mass et Ovens (2024).** The Meteorology of the August 2023 Maui Wildfire. *Weather and Forecasting*. Pression, radar et photographies renseignent sur la tempête de vent descendant et le ressaut côtier à Maui. [Publication](https://doi.org/10.1175/waf-d-23-0210.1)
+
+<a id="r64"></a>
+
+**R64 · Juliano et al. (2024).** Brief communication: The Lahaina Fire disaster – how models can be used to understand and predict wildfires. *Natural Hazards and Earth System Sciences*. Coupes et cartes WRF-LES du ressaut de Lahaina, puis propagation simulée dans la zone bâtie. [Publication](https://doi.org/10.5194/nhess-24-47-2024)
+
+<a id="r65"></a>
+
+**R65 · Ehrke et al. (2024).** Interactions Between a High-Intensity Wildfire and an Atmospheric Hydraulic Jump in the Case of the 2023 Lahaina Fire. *Atmosphere*. Compare la position du ressaut de Lahaina et la propagation avec et sans rétroaction thermique du feu. [Publication](https://doi.org/10.3390/atmos15121424)
+
+<a id="r66"></a>
+
+**R66 · Lahaye et al. (2024).** Handbook with guidelines for fire fighters to face to extreme fires, fires in WUI and fires in high latitudes/altitudes. *FirEUrisk, D2.6*. La section 8.2.1 confronte témoignages et enregistrements au sommet du ravin de Freixo. [Rapport](https://fireurisk.eu/wp-content/uploads/2025/02/D2.6-Handbook-with-guidelines-Final-approved_EN.pdf#page=64)

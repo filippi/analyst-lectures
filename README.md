@@ -43,6 +43,8 @@ python animations/secteur_sec.py
 python animations/blocage.py
 python animations/kilmore.py
 python animations/couche_limite.py
+python animations/relief.py
+python animations/lahaina.py
 python scripts/build.py
 ```
 
