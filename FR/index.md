@@ -1,0 +1,21 @@
+# Météorologie des feux de végétation
+
+Comment un flanc devient-il une tête de feu ? Comment une colonne de fumée devient-elle un nuage ? Un cours pour les analystes qui relient la météo à la propagation d’un incendie.
+
+<figure>
+<img src="../assets/figures/bascule.png" alt="Vue en plan d’un feu allongé avant et après une bascule du vent. La nouvelle tête se développe sur l’ancien flanc.">
+<figcaption>Bascule du vent en vue de dessus. À droite, l’ancien flanc devient la nouvelle tête de feu.</figcaption>
+</figure>
+
+## Entrer dans le cours
+
+- [Phénomènes dangereux](phenomenes.md)
+  Comprendre ce qui change la vitesse, la direction ou le mode de propagation.
+- [Instruments et observations](instruments.md)
+  Choisir un point de vue sur le feu et connaître les limites de chaque mesure.
+- [Démarche d’analyse](analyse.md)
+  Anticiper les évolutions possibles, suivre leur activation et établir leurs conséquences.
+
+## Approfondir
+
+La revue confronte les mécanismes physiques aux observations de terrain, aux expériences et aux simulations. Chaque notice bibliographique précise ce que l’étude apporte à l’analyse. [Lire la revue scientifique](revue.md) · [Consulter les 60 références](bibliographie.md)
