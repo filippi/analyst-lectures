@@ -56,7 +56,7 @@ Le rendu produit une vidéo H.264 et extrait l’image fixe de sa dernière séq
 
 ## Leçon longue sur l’émagramme
 
-La [leçon française](FR/lire-emagramme.md) reprend le scénario de Jean-Baptiste Filippi et Antonella Massaiu. Dans `animations/emagramme/fr.json`, chaque séquence comporte son texte à l’écran, ses notes pour le formateur et sa durée. Les deux exercices d’observation utilisent les fichiers archivés dans `assets/sondages` et `assets/saumos`. Le profil d’exercice peut être recréé avec `python animations/emagramme/generate_synthetic.py`. Le script de rendu produit le MP4 silencieux, son image de présentation, les chapitres, le commentaire WebVTT et le texte du formateur. Le rendu synchronise aussi les minutages de la page française grâce aux identifiants de séquence.
+La [leçon française](FR/lire-emagramme.md) reprend le scénario de Jean-Baptiste Filippi et Antonella Massaiu. Dans `animations/emagramme/fr.json`, chaque séquence comporte son texte à l’écran, ses notes pour le formateur et sa durée. Les deux exercices d’observation utilisent les fichiers archivés dans `assets/sondages` et `assets/saumos`. Le profil d’exercice peut être recréé avec `python animations/emagramme/generate_synthetic.py`. Le script de rendu produit le MP4 silencieux, son image de présentation, les chapitres, le commentaire WebVTT et le texte du formateur. Sur GitHub Actions, `--if-needed` contrôle les empreintes des scripts, des données et des cinq produits du film. Toute modification d’une entrée ou d’un média déclenche le recalcul. La commande sans option force le rendu complet. Le rendu synchronise aussi les minutages de la page française grâce aux identifiants de séquence.
 
 ### Consigne pour une leçon sur les modèles et les ensembles
 

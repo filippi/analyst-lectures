@@ -1,0 +1,157 @@
+{
+  "sources": {
+    "animations/emagramme/__init__.py": "49ce8f2123e5878e53fdd7aedf9ed9e8800ce872f5536d19475c3ad5e69a2f7d",
+    "animations/emagramme/base.py": "f89effa1ad93b4b02e32bacd9856fc7c6605100a85071057d62d84b08cdcc0b7",
+    "animations/emagramme/components/atmospheric_column.py": "86cc5da1ad38937d37f4a6e20f13f83fdabd0af286e8490d0a02faafc75ef501",
+    "animations/emagramme/components/labels.py": "9f4b3c6ba6a6403bbfe89cf1309d11fa90d6844dcf63d13b3dddb95e09fc827b",
+    "animations/emagramme/components/skewt_panel.py": "3cae1115fa859d65f68c81ec8d148b81f5a2c8df102994fdf032cebcd4ecc5f7",
+    "animations/emagramme/diagnostics.py": "5ed1bdacde187f294b68c125e1938a84c9534f796326937d7011984ed207a37b",
+    "animations/emagramme/film.py": "9fbe695c5c6b69bb1b2f2338e3a409e6d533bec6958f5bda2244a28cbedec49e",
+    "animations/emagramme/fr.json": "ac8724ba8d6ee139edefe7dad3707936b5cdd34bf9eec8236f30c557fc419650",
+    "animations/emagramme/generate_synthetic.py": "5a3a8bb715691402ab4c4bcbf54cfcd40125591fb4841c9bbdf33da49226ba33",
+    "animations/emagramme/skewt_geometry.py": "cbfe325b2c40296acd61e925a686bd80cc057088e538b6ab0758396388e7d87b",
+    "animations/emagramme/sounding.py": "36cd19452dc025b8329a5bea63b356abcd74c91fbe76d5f3f496daaf681ef67a",
+    "animations/emagramme/theme.py": "b6e7dd5647cc2c27468835c60d4a8f288ce4278a306029cde9325ce0e75c4cd7",
+    "animations/render_emagramme.py": "0461b2dff067c4c50d0b794fac828c16983589ac0e3b5bbea1daa3879f1a1e36",
+    "animations/requirements.txt": "d5c69bbac348758358d100ff982ecf8cc764c0d619a59842af160c328e5d1228",
+    "assets/emagramme/lesson01_synthetic.csv": "67a32188ce757e0745ddf39147792bbaf8d2435fe4f25465d9bd39b2c0906295",
+    "assets/emagramme/lesson01_synthetic.json": "80fa33d9e2c81b4f89bdfbdf7dfee58aa1a2f5b56bee62ffa8860bb44e00d1c8",
+    "assets/saumos/aqua-20260724.jpg": "200e35d64efe099729fa512f4372f72469d70cfb77b81c9dfcc2ac32fa02bcd9",
+    "assets/saumos/merignac-20260724.csv": "132b9b59790ccf32396827079cdcc51e88f180570e9dbab1771362747a783dd5",
+    "assets/sondages/diagrammes/74626-201306301200.png": "a148d7c98801f537b240dd7d4812936ae4587eff1abbad77bbbe0111065b5705"
+  },
+  "produits": {
+    "assets/emagramme/apercu.jpg": "080827b77fc2fe1996f5fe0ad29a36e1dd9a05b8aaeff54cee687641feeae11e",
+    "assets/emagramme/chapitres.vtt": "6e7c0d9be814f416f079ea47888d118dee341efe20c894836b7a2d276ddd3cc1",
+    "assets/emagramme/commentaire-fr.vtt": "8a79607707014ae72c3e3f66a6530f89a6274549fe538fe98236f2d9ff15e5d0",
+    "assets/emagramme/lecture.mp4": "a35f541f769193941e094c5735f1ecdf415c8b30b85da95bb4f5c6457ba43f4e",
+    "assets/emagramme/notes-fr.txt": "b953622be7d464b1f3cc32579632655687fcdf0ef25848001c028a7e59ce61c9"
+  },
+  "chronologie": [
+    [
+      "opening",
+      0.0,
+      15.999999999999996
+    ],
+    [
+      "profile",
+      15.999999999999996,
+      32.99999999999997
+    ],
+    [
+      "formats",
+      32.99999999999997,
+      54.933333333333664
+    ],
+    [
+      "axes",
+      54.933333333333664,
+      72.93333333333388
+    ],
+    [
+      "curves",
+      72.93333333333388,
+      94.93333333333358
+    ],
+    [
+      "layers",
+      94.93333333333358,
+      114.93333333333337
+    ],
+    [
+      "parcel",
+      114.93333333333337,
+      134.99999999999943
+    ],
+    [
+      "dry",
+      134.99999999999943,
+      152.99999999999898
+    ],
+    [
+      "lcl",
+      152.99999999999898,
+      173.9999999999985
+    ],
+    [
+      "moist",
+      173.9999999999985,
+      194.99999999999804
+    ],
+    [
+      "buoyancy",
+      194.99999999999804,
+      216.99999999999773
+    ],
+    [
+      "lfc",
+      216.99999999999773,
+      234.99999999999758
+    ],
+    [
+      "el",
+      234.99999999999758,
+      251.99999999999744
+    ],
+    [
+      "cin",
+      251.99999999999744,
+      274.99999999999727
+    ],
+    [
+      "cape",
+      274.99999999999727,
+      297.99999999999704
+    ],
+    [
+      "plume",
+      297.99999999999704,
+      314.9999999999969
+    ],
+    [
+      "fire_source",
+      314.9999999999969,
+      338.9999999999963
+    ],
+    [
+      "fire_moisture",
+      338.9999999999963,
+      360.9999999999961
+    ],
+    [
+      "boundary_layer",
+      360.9999999999961,
+      378.9999999999956
+    ],
+    [
+      "evidence",
+      378.9999999999956,
+      398.9999999999953
+    ],
+    [
+      "reading",
+      398.9999999999953,
+      415.99999999999517
+    ],
+    [
+      "ending",
+      415.99999999999517,
+      435.99999999999494
+    ],
+    [
+      "downdraft",
+      435.99999999999494,
+      462.99999999999466
+    ],
+    [
+      "saumos",
+      462.99999999999466,
+      490.99999999999415
+    ],
+    [
+      "observations",
+      490.99999999999415,
+      514.9999999999937
+    ]
+  ]
+}

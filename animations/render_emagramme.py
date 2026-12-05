@@ -1,4 +1,6 @@
 """Construit le film silencieux, ses chapitres MP4/WebVTT et le texte du formateur."""
+import argparse
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -15,6 +17,43 @@ OUT = ROOT / "assets/emagramme"
 def stamp(seconds):
     ms = round(1000 * seconds)
     return f"{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02}.{ms%1000:03}"
+
+
+OUTPUTS = (
+    "lecture.mp4",
+    "apercu.jpg",
+    "chapitres.vtt",
+    "commentaire-fr.vtt",
+    "notes-fr.txt",
+)
+MANIFEST = OUT / "rendu.json"
+
+
+def fingerprint(paths):
+    result = {}
+    for path in sorted(paths):
+        if not path.is_file():
+            return {}
+        result[path.relative_to(ROOT).as_posix()] = hashlib.sha256(
+            path.read_bytes()
+        ).hexdigest()
+    return result
+
+
+def inputs():
+    return fingerprint(
+        [
+            *SCENE.rglob("*.py"),
+            SCENE / "fr.json",
+            Path(__file__).resolve(),
+            ROOT / "animations/requirements.txt",
+            OUT / "lesson01_synthetic.csv",
+            OUT / "lesson01_synthetic.json",
+            ROOT / "assets/saumos/merignac-20260724.csv",
+            ROOT / "assets/saumos/aqua-20260724.jpg",
+            ROOT / "assets/sondages/diagrammes/74626-201306301200.png",
+        ]
+    )
 
 
 def sync_lesson(timeline):
@@ -40,7 +79,17 @@ def sync_lesson(timeline):
     path.write_text(text)
 
 
-def run():
+def run(if_needed=False):
+    source_hashes = inputs()
+    products = [OUT / name for name in OUTPUTS]
+    if if_needed and source_hashes and MANIFEST.is_file():
+        last = json.loads(MANIFEST.read_text())
+        if last["sources"] == source_hashes and last["produits"] == fingerprint(
+            products
+        ):
+            sync_lesson(last["chronologie"])
+            print("Film vérifié par SHA-256, chapitres synchronisés.")
+            return
     segments = json.loads((SCENE / "fr.json").read_text())["segments"]
     with tempfile.TemporaryDirectory() as work:
         work = Path(work)
@@ -180,6 +229,25 @@ def run():
         ):
             (OUT / name).write_text("\n".join(lines).rstrip() + "\n")
 
+    MANIFEST.write_text(
+        json.dumps(
+            {
+                "sources": source_hashes,
+                "produits": fingerprint(products),
+                "chronologie": timeline,
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n"
+    )
+
 
 if __name__ == "__main__":
-    run()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--if-needed",
+        action="store_true",
+        help="Réutiliser le film si les sources et les produits ont les mêmes empreintes.",
+    )
+    run(parser.parse_args().if_needed)

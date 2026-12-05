@@ -2,3 +2,5 @@ manim==0.19.2
 matplotlib==3.10.8
 scipy>=1.13,<2
 metpy==1.7.1
+# Manim 0.19 construit ses calques RGBA avec le mode explicite de Pillow.
+pillow==11.3.0
