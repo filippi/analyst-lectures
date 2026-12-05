@@ -4,9 +4,11 @@
 
 Le cours s’adresse aux analystes qui relient la météorologie au comportement des incendies. Il associe un [catalogue illustré](FR/phenomenes.md), les [instruments et observations](FR/instruments.md) et la [démarche d’analyse](FR/analyse.md). La [revue](FR/revue.md), la [bibliographie annotée](FR/bibliographie.md) et les [notices BibTeX](references.bib) documentent les mécanismes.
 
+Le [guide international des formations et ressources](EN/index.md) et ses exercices sont rédigés en anglais dans le répertoire `EN/`.
+
 ## Éditer et prévisualiser
 
-Les pages du cours sont les fichiers Markdown de `FR/`. Donner à chaque page un seul titre de niveau 1. Les liens relatifs entre fichiers `.md`, vers les figures et vers les références fonctionnent dans le dépôt. Le générateur adapte les liens pour le site.
+Les pages du cours sont les fichiers Markdown de `FR/` et `EN/`. Donner à chaque page un seul titre de niveau 1. Les liens relatifs entre fichiers `.md`, vers les figures et vers les références fonctionnent dans le dépôt. Le générateur adapte les liens pour le site.
 
 Avec Python 3.10 ou ultérieur et Pandoc installé, depuis la racine du dépôt :
 
@@ -19,7 +21,7 @@ Ouvrir [l’aperçu local](http://localhost:8000/). Le générateur vérifie les
 
 ## Traduire
 
-La configuration [des langues](site/langues.json) prévoit le français, l’espagnol, l’anglais et le portugais. Pour ouvrir une édition, créer `ES/index.md`, `EN/index.md` ou `PT/index.md`. Traduire ensuite chaque chapitre en conservant son chemin, par exemple `ES/analyse.md`. Les titres et le texte du lien peuvent être traduits librement. Les ancres bibliographiques explicites, par exemple `r26`, restent communes. Pendant une traduction partielle, un lien explicite vers `../FR/chapitre.md` peut renvoyer à la source française.
+La configuration [des langues](site/langues.json) prévoit le français, l’espagnol, l’anglais et le portugais. Pour ouvrir une édition, créer par exemple `ES/index.md` ou `PT/index.md`. Traduire ensuite chaque chapitre en conservant son chemin, par exemple `ES/analyse.md`. Les titres et le texte du lien peuvent être traduits librement. Les ancres bibliographiques explicites, par exemple `r26`, restent communes. Pendant une traduction partielle, un lien explicite vers `../FR/chapitre.md` peut renvoyer à la source française.
 
 Le sélecteur d’une page présente les langues dans lesquelles le même chapitre existe. Pour ajouter le grec, définir `el` et ses libellés dans la configuration, puis ajouter `EL/index.md`. Les mêmes pictogrammes, figures et vidéos sont utilisés par toutes les éditions. Les légendes et les descriptions accessibles appartiennent au Markdown de chaque langue.
 
