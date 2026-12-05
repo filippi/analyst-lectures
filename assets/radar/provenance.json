@@ -1,0 +1,14 @@
+{
+  "origine": "Météo-France, réseau ARAMIS",
+  "catalogue": "https://radarsmf.aeris-data.fr/",
+  "centre_lon_lat": [
+    -0.9,
+    44.7
+  ],
+  "projection": "+proj=aeqd +lat_0=44.70 +lon_0=-0.90 +datum=WGS84 +units=m +type=crs",
+  "grille": "km, axe croissant est et nord",
+  "tables_retex_sha256": {
+    "hauteurs_echo.csv": "c7c463a21f818cbad54ed4a818cf970790a94409c7d040da6e5826c57f92f659",
+    "controle_portes_natives.csv": "9a4df46acdc2376c4897d14be5e70aaf42295e892827c5b86883a632086759c1"
+  }
+}

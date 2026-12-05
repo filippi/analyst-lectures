@@ -1,5 +1,5 @@
 // Les liens restent des fragments temporels MP4 quand le script est désactivé.
-const lecteur = document.getElementById("film-emagramme");
+const lecteur = document.querySelector("video[controls]");
 const reperes = Array.from(document.querySelectorAll('a[id][href*="lecture.mp4#t="]'));
 
 function allerAuPassage(lien, lecture) {

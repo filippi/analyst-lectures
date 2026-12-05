@@ -22,6 +22,8 @@ Une ascendance alimentée à sa base peut traverser une couche épaisse après c
 
 Des précipitations peuvent se former puis s’évaporer dans l’air sec sous le nuage. L’air refroidi peut descendre et s’étaler au sol, déplaçant les secteurs exposés aux rafales. La foudre peut initier de nouveaux foyers. Dater chaque effet par les observations au sol ou le réseau de foudre, même lorsque la structure profonde est déjà établie au radar. [Inventaire des pyroCb](bibliographie.md#r24)
 
+[Exercice radar à Saumos](lire-radar.md#momuy) · Dater le passage d’un écho ténu à un écho profond sur deux tours de Momuy.
+
 ## Rejeu · Pioneer Fire, Idaho, 29 août 2016
 
 Les vues aériennes montrent la transition de la fumée vers le nuage. Le radar documente des sommets atteignant environ **12,1 km**. Le résultat le plus instructif du radar Doppler aéroporté est la position de l’ascendance extrême, **au moins 58 m/s sous la base nuageuse**, estimée vers 6 km d’altitude. L’essentiel de cette accélération mesurée s’est donc produit dans la partie encore sèche. Le nuage profond est établi par les autres vues de la colonne. [Rodriguez et al., figures 1, 2 et 4](https://doi.org/10.1029/2020GL089001) · [THERRA · AogNKYBXjbw](https://pyroscope.ecmwf-pyroscope.compute.cci2.ecmwf.int/therra/event.html?events=AogNKYBXjbw)

@@ -32,6 +32,7 @@ jobs:
         run: |
           python animations/render.py
           python animations/render_emagramme.py --if-needed
+          python animations/render_radar.py --if-needed
           python animations/profil_saumos.py
           python animations/secteur_sec.py
           python animations/blocage.py

@@ -32,6 +32,8 @@ Ces deux niveaux décrivent la progression de l’analyse dans le cours. Les dis
 
 ## Radar · suivre la montée du panache
 
+[Film de formation · Lire un volume radar de feu](lire-radar.md). Rejouer le 25 juillet à Saumos, tour par tour, puis comparer Z, Doppler, ρHV et sommet d’écho.
+
 Le radar émet des impulsions et reçoit le signal rétrodiffusé par les particules. À chaque distance, azimut et élévation, le traitement fournit notamment la réflectivité horizontale **Z** (dBZ), la vitesse Doppler radiale, la réflectivité différentielle **ZDR** (dB) et le coefficient de corrélation **ρHV**. Pour suivre un feu, commencer par localiser les échos par rapport aux points chauds et au vent en altitude, puis comparer les balayages successifs. [Observations polarimétriques de panaches, Aydell et Clements](https://journals.ametsoc.org/view/journals/mwre/149/5/MWR-D-20-0198.1.xml)
 
 | Produit à lire | Comment l’obtenir ou le lire | Ce qui peut tromper |

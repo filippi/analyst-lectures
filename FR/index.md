@@ -24,6 +24,8 @@ Comment un flanc devient-il une tête de feu ? Comment une colonne de fumée dev
 
 [Lire un émagramme pour analyser un feu](lire-emagramme.md) · Film de formation en français avec exercices sur Yarnell Hill et Saumos.
 
+[Lire un volume radar de feu](lire-radar.md) · Suivre la colonne de Saumos dans les tours de Bordeaux et de Momuy.
+
 ## Documentation
 
 [Formations d’analystes incendie dans le monde (en anglais)](../documentation/index.md) · [Toute la documentation](documentation.md)
