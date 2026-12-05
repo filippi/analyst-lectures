@@ -25,7 +25,7 @@ Le sélecteur d’une page présente les langues dans lesquelles le même chapit
 
 ## Produire les figures et les animations
 
-Les [pictogrammes SVG](assets/pictos/) ont des noms de fichiers stables et ne contiennent aucun texte. Les figures et vidéos sont dans [assets/figures](assets/figures/). La première [scène Manim](animations/bascule.py) produit l’animation et son image fixe. Les commentaires, transcriptions et légendes d’un futur enregistrement audio peuvent être ajoutés au chapitre qui l’utilise, avec un lien vers le média hébergé ailleurs.
+Les [pictogrammes SVG](assets/pictos/) ont des noms de fichiers stables et ne contiennent aucun texte. Les figures et vidéos sont dans [assets/figures](assets/figures/). Les scènes Manim illustrent la [bascule du vent](animations/bascule.py) et le [passage du panache sec au pyroCu](animations/panache_pyrocu.py). Les commentaires, transcriptions et légendes d’un futur enregistrement audio peuvent être ajoutés au chapitre qui l’utilise, avec un lien vers le média hébergé ailleurs.
 
 Après installation de FFmpeg, de Cairo, de Pango et de pkg-config, utiliser Python 3.12 ou 3.13 dans un environnement virtuel :
 
@@ -34,6 +34,7 @@ python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r animations/requirements.txt
 python animations/render.py
+python animations/profil_saumos.py
 python scripts/build.py
 ```
 
@@ -42,3 +43,5 @@ Le rendu produit une vidéo H.264 et extrait l’image fixe de sa dernière séq
 ## Publier
 
 Le [workflow GitHub Actions](.github/workflows/pages.yml) régénère les médias, construit les éditions disponibles et contrôle les liens. Une pull request déclenche la construction. Un envoi sur `main` publie également le résultat sur GitHub Pages. La source de déploiement, dans **Settings → Pages**, est **GitHub Actions**.
+
+Le [cas de Saumos](FR/panache-pyrocu.md) donne les liens de téléchargement de la mosaïque MODIS et du radiosondage. Pour recalculer les médianes de la montée depuis le JSON Météo-France, lancer `python animations/profil_saumos.py /chemin/07510.2026072412.json`. Le rendu courant utilise le tableau de médianes versionné.

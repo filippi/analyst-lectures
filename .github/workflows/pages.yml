@@ -28,8 +28,10 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends pandoc ffmpeg libcairo2-dev libpango1.0-dev pkg-config
           python -m pip install -r animations/requirements.txt
-      - name: Produire la vidéo et la figure
-        run: python animations/render.py
+      - name: Produire les animations et les figures
+        run: |
+          python animations/render.py
+          python animations/profil_saumos.py
       - name: Construire le site et vérifier ses liens
         run: python scripts/build.py
       - uses: actions/upload-pages-artifact@v3
